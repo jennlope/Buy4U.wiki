@@ -2,6 +2,7 @@
 
 # Seccion 2. Determinación de necesidades
 
+## Requisitos Funcionales del sistema
 **RF 1:** El sistema debe registrar automáticamente cada interacción del usuario con los productos (vistas, clics, compras).
 
 **RF 2:** El sistema debe almacenar el historial de búsqueda y navegación de cada usuario.
