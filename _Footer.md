@@ -20,3 +20,5 @@
 **RF 8:** El sistema debe mostrar la calificación promedio y el número total de reseñas en la página de cada producto.
 
 **RF 9:** El sistema debe permitir a los usuarios ordenar las reseñas por fecha (más recientes), calificación (más alta/baja) y utilidad.
+
+## Exploración de antecedentes
