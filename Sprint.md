@@ -59,6 +59,7 @@
 
 # Sección 3. User Story Mapping y Backlog del Producto
 ## Story Mapping 
+![Imagen de WhatsApp 2025-08-03 a las 23 42 43_9d72ddb7](https://github.com/user-attachments/assets/11a93e96-2605-4d7c-8c73-7dab50ba9b66)
 ## Backlog 
 [Enlace Backlog](https://github.com/users/jennlope/projects/1/views/1)
 ## Sprint 1 Planning
