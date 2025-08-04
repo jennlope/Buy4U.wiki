@@ -15,7 +15,7 @@
 
 **RF 6:**  El sistema debe mostrar gráficos y visualizaciones para representar las tendencias de ventas y el comportamiento del usuario.
 
-**RF 7:** El sistema debe permitir a los usuarios registrados dejar una reseña escrita y una calificación (de 1 a 5 estrellas) para cada producto comprado.
+**RF 7:** El sistema debe permitir a los usuarios registrados dejar una reseña escrita y una calificación (de 1 a 5 estrellas) para cada producto.
 
 **RF 8:** El sistema debe mostrar la calificación promedio y el número total de reseñas en la página de cada producto.
 
