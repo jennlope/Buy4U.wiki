@@ -42,6 +42,7 @@
 # Sección 3. User Story Mapping y Backlog del Producto
 ## Story Mapping 
 ## Backlog 
+[Enlace Backlog](https://github.com/users/jennlope/projects/1/views/1)
 ## Sprint 1 Planning
 
 # Diseño de la Arquitectura 
