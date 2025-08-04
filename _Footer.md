@@ -22,3 +22,9 @@
 **RF 9:** El sistema debe permitir a los usuarios ordenar las reseñas por fecha (más recientes), calificación (más alta/baja) y utilidad.
 
 ## Exploración de antecedentes
+
+# Seccion 3. User Story Mapping y Backlog del Producto
+
+## User story map
+
+![Imagen de WhatsApp 2025-08-03 a las 23 42 43_9d72ddb7](https://github.com/user-attachments/assets/11a93e96-2605-4d7c-8c73-7dab50ba9b66)
