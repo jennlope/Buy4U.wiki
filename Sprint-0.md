@@ -63,6 +63,7 @@
 ## Backlog 
 [Enlace Backlog](https://github.com/users/jennlope/projects/1/views/1)
 ## Sprint 1 Planning
+Las historias de usuario asignadas al **Sprint 1** se encuentran organizadas en la columna "To Do" del tablero de GitHub Projects.
 
 # Diseño de la Arquitectura 
 ## Alcance 
