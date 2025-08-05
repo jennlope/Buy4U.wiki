@@ -121,6 +121,40 @@ Las historias de usuario asignadas al **Sprint 1** se encuentran organizadas en 
 <img width="729" height="807" alt="image" src="https://github.com/user-attachments/assets/7d4a2157-e27e-4edb-b2f0-014d68d03f1f" />
 
 ## Descripción de los componentes
+
+A continuación se describen los principales componentes del sistema propuesto, sus funciones y cómo se relacionan entre sí:
+
+### 1. Componente de Registro de Interacciones
+Este módulo se encarga de capturar automáticamente las acciones que realiza el usuario dentro de la plataforma (clics, vistas, compras). Cada interacción se guarda con su respectivo timestamp, ID del usuario y del producto asociado. Esta información alimenta los módulos de analítica y recomendaciones.
+
+### 2. Componente de Historial de Navegación y Compras
+Encargado de almacenar y gestionar el historial individual de cada usuario, incluyendo búsquedas, productos vistos y compras realizadas. Este historial puede ser consultado desde el perfil del usuario y sirve como base para recomendaciones personalizadas.
+
+### 3. Componente de Reseñas y Calificaciones
+Permite a los usuarios dejar opiniones escritas y calificaciones sobre los productos adquiridos. También gestiona la visualización de calificaciones promedio y permite ordenar las reseñas por fecha, utilidad o puntuación.
+
+### 4. Componente de Analítica
+Genera reportes automáticos sobre el comportamiento de los usuarios y el rendimiento de los productos (más vistos, más comprados, más agregados al carrito). Este componente ofrece datos valiosos tanto para el área comercial como para marketing.
+
+### 5. Componente de Visualización de Datos
+Integra gráficos y dashboards interactivos que muestran las tendencias de ventas, actividad de los usuarios, productos más relevantes, entre otros. Este componente facilita la interpretación de los datos generados por el módulo de analítica.
+
+### 6. Componente de Filtros Administrativos
+Brinda a los administradores herramientas para filtrar los datos recolectados por fecha, categoría de producto o demografía del usuario. Esto permite realizar análisis más específicos y tomar decisiones informadas.
+
+### 7. Componente de Seguridad y Autenticación
+Módulo encargado de gestionar los accesos, permisos de usuarios (cliente, administrador) y protección de datos sensibles. Incluye el login, registro y control de sesiones activas.
+
+### 8. Componente de Gestión de Productos
+Se encarga de almacenar, actualizar y mostrar la información de los productos disponibles en la plataforma. Cada producto contiene atributos como nombre, descripción, precio, imágenes, categoría, disponibilidad, etc.
+
+### 9. Componente de Carrito de Compras
+Permite a los usuarios registrados agregar productos al carrito, modificar cantidades y proceder al proceso de compra. Este componente está vinculado al historial de compras y a las estadísticas de producto.
+
+---
+
+Estos componentes trabajan en conjunto para brindar una plataforma robusta, adaptable y centrada tanto en la experiencia del usuario como en la toma de decisiones basadas en datos.
+
 ## Diagrama de componentes del sistema 
 ![WhatsApp Image 2025-08-05 at 12 28 34 AM](https://github.com/user-attachments/assets/7d2d2f2e-d7ea-47fb-ab5e-8b12594ec84e)
 
