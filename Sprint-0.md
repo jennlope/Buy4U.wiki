@@ -122,6 +122,8 @@ Las historias de usuario asignadas al **Sprint 1** se encuentran organizadas en 
 
 ## Descripción de los componentes
 ## Diagrama de componentes del sistema 
+![WhatsApp Image 2025-08-05 at 12 28 34 AM](https://github.com/user-attachments/assets/7d2d2f2e-d7ea-47fb-ab5e-8b12594ec84e)
+
 ## Tecnologías a emplear
 | Herramienta/Plataformas | Descripción |
 |---|---|
