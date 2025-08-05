@@ -75,7 +75,8 @@ Las historias de usuario asignadas al **Sprint 1** se encuentran organizadas en 
 ## Alcance 
 ## Dimensiones del sistema y Requisitos no funcionales
 ## Modelado del dominio
-<img width="767" height="814" alt="image" src="https://github.com/user-attachments/assets/cc542ff1-f060-49b3-9154-8cb5eb8d0a20" />
+
+<img width="729" height="807" alt="image" src="https://github.com/user-attachments/assets/7d4a2157-e27e-4edb-b2f0-014d68d03f1f" />
 
 ## Descripción de los componentes
 ## Diagrama de componentes del sistema 
