@@ -1,5 +1,32 @@
 # Sección 1. Generalidades del Proyecto
-## Descripción del problema y su solución software
+## Descripción del Problema y Solución Software
+
+### Análisis del Problema Detectado
+
+Tras una revisión del funcionamiento actual de la plataforma de comercio electrónico de la empresa, se identificaron diversas oportunidades de mejora relacionadas con la experiencia del usuario, la recolección de datos , la capacidad de análisis y sus finanzas. Actualmente, el sistema no cuenta con herramientas que le permitan registrar de forma automática las interacciones de los usuarios con los productos, lo cual limita la posibilidad de entender el comportamiento real de los clientes dentro del sitio.
+
+Además, se evidenció la ausencia de un historial de navegación y búsqueda personalizado, lo que impide ofrecer recomendaciones ajustadas a los intereses del usuario. También se identificó una falta de mecanismos para visualizar gráficamente el rendimiento de los productos y las tendencias de compra, lo que dificulta la toma de decisiones estratégicas por parte del equipo administrativo.
+
+Finalmente, se observó que el sistema actual no permite una gestión eficiente de las reseñas de productos, ni presenta información clave como calificaciones promedio o filtros útiles para ordenar las opiniones de los clientes.
+
+### Solución Software Propuesta
+
+Como respuesta a los hallazgos anteriores, se propone el desarrollo e implementación de una solución software integral enfocada en tres pilares: analítica de usuario, visualización de datos y experiencia social de compra. Esta solución estará integrada directamente a la plataforma de comercio electrónico de la empresa.
+
+El sistema propuesto contará con las siguientes funcionalidades:
+
+* Registro automático de todas las interacciones de los usuarios (vistas, clics, compras) con los productos.
+* Almacenamiento del historial de navegación y búsqueda para mejorar la personalización de la experiencia.
+* Visualización del historial de compras por parte del usuario, ordenado cronológicamente.
+* Generación de informes automáticos sobre los productos más populares y el comportamiento de los usuarios.
+* Herramientas de filtrado para que los administradores puedan analizar los datos según fechas, categorías y perfiles demográficos.
+* Visualizaciones gráficas que faciliten la interpretación de tendencias de venta y comportamiento del consumidor.
+* Módulo de reseñas que permita a los clientes calificar los productos (de 1 a 5 estrellas) y dejar comentarios escritos.
+* Visualización de la calificación promedio y número total de reseñas en cada producto.
+* Opciones para que los usuarios ordenen las reseñas por fecha, calificación o utilidad.
+
+Esta solución busca transformar la plataforma actual en un sistema más inteligente, orientado a los datos y centrado en el usuario, con el fin de aumentar la eficiencia operativa, mejorar la toma de decisiones estratégicas y fortalecer la fidelidad del cliente.
+
 
 ## Personas y roles del proyecto 
 | Integrante | Correo Institucional | Rol |
