@@ -57,6 +57,21 @@
 
 ## Exploración de antecedentes 
 
+### 1. Amazon
+url: https://www.amazon.com 
+<img width="1921" height="927" alt="image" src="https://github.com/user-attachments/assets/f297b64a-37f9-48b1-b3e5-aab62dc3cb8c" />
+<img width="1874" height="898" alt="image" src="https://github.com/user-attachments/assets/75249c2d-452a-45ed-b741-729b94eecf29" />
+
+### 2. Mercado Libre
+url: https://www.mercadolibre.com.co/
+<img width="1265" height="852" alt="image" src="https://github.com/user-attachments/assets/d4aa72d7-7774-4dac-a1ec-d30f1888b01f" />
+
+### 3. Falabella
+url: https://www.falabella.com.co/falabella-co
+<img width="1898" height="861" alt="image" src="https://github.com/user-attachments/assets/0db6b776-fc7b-4c04-a3de-f2e44c44f9aa" />
+
+Estas tres aplicaciones, si bien son gigantes del comercio electrónico con un amplio alcance, no se especializan únicamente en dispositivos móviles. Nuestra aplicación busca diferenciarse precisamente en ese nicho, ofreciendo una experiencia de compra y venta más enfocada. Nuestro objetivo es ser una plataforma ideal para los pequeños vendedores de dispositivos móviles, brindándoles herramientas específicas y un entorno más adecuado para hacer crecer sus negocios, algo que los grandes mercados generalistas no pueden ofrecer de manera tan personalizada.
+
 # Sección 3. User Story Mapping y Backlog del Producto
 ## Story Mapping 
 ![Imagen de WhatsApp 2025-08-03 a las 23 42 43_9d72ddb7](https://github.com/user-attachments/assets/11a93e96-2605-4d7c-8c73-7dab50ba9b66)
