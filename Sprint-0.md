@@ -81,7 +81,55 @@ Este enfoque dual permite que tanto los usuarios como los administradores se ben
 
 
 
-## Glosario de términos
+# ## Glosario de términos
+
+A continuación se definen los términos más relevantes utilizados en la documentación del sistema:
+
+### Analítica
+Proceso de recopilación, procesamiento e interpretación de datos para obtener información útil sobre el comportamiento de los usuarios y el rendimiento de los productos dentro de la plataforma.
+
+### Calificación
+Valoración numérica (generalmente de 1 a 5 estrellas) que un usuario asigna a un producto luego de haberlo adquirido, como forma de compartir su nivel de satisfacción.
+
+### Carrito de compras
+Funcionalidad que permite a los usuarios agregar productos que desean adquirir antes de proceder con el pago. Es una representación temporal del pedido del usuario.
+
+### Click
+Interacción registrada cuando un usuario hace clic en un elemento específico de la plataforma, como un botón, imagen o enlace de producto.
+
+### Dashboard
+Panel visual donde se presentan métricas, gráficos e indicadores clave del sistema, normalmente destinado a los administradores.
+
+### Demografía
+Información estadística sobre los usuarios, como edad, género o ubicación geográfica, usada para segmentar y analizar comportamientos.
+
+### Historial de compras
+Registro cronológico de todas las compras realizadas por un usuario dentro de la plataforma.
+
+### Historial de navegación
+Conjunto de productos o categorías que un usuario ha visualizado o buscado durante su interacción con el sistema.
+
+### Interacción
+Cualquier acción que un usuario realiza dentro de la plataforma (clics, vistas, búsquedas, compras, reseñas).
+
+### Producto
+Elemento disponible en la plataforma para ser visualizado, reseñado o adquirido por los usuarios. Contiene información como nombre, precio, categoría, imagen, entre otros.
+
+### Recomendaciones personalizadas
+Sugerencias generadas por el sistema con base en el historial de navegación y comportamiento del usuario, con el fin de mejorar la experiencia de compra.
+
+### Reseña
+Opinión escrita por un usuario sobre un producto adquirido, normalmente acompañada de una calificación. Permite compartir experiencias con otros compradores.
+
+### Usuario registrado
+Persona que ha creado una cuenta en la plataforma, lo que le permite acceder a funcionalidades adicionales como historial, carrito, reseñas y personalización.
+
+### Visualización de datos
+Representación gráfica o tabular de la información recolectada por el sistema, útil para la toma de decisiones.
+
+### Vista
+Interacción registrada cuando un usuario accede a la página de un producto o sección del sistema.
+
 
 
 # Sección 2. Determinación de necesidades 
