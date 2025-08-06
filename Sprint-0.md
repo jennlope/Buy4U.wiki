@@ -81,7 +81,7 @@ Este enfoque dual permite que tanto los usuarios como los administradores se ben
 
 
 
-# ## Glosario de términos
+# Glosario de términos
 
 A continuación se definen los términos más relevantes utilizados en la documentación del sistema:
 
