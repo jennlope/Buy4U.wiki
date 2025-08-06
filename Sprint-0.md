@@ -170,4 +170,14 @@ Estos componentes trabajan en conjunto para brindar una plataforma robusta, adap
 |Docker|Herramienta de virtualización ligera que permite contenerizar la aplicación, asegurando que funcione igual en cualquier entorno. Útil para pruebas y despliegue.|
 # Diseño de Interfaces
 ## Prototipo
+https://app.uizard.io/p/f5576bfa/preview
 ## Prueba de prototipo
+<img width="989" height="617" alt="image" src="https://github.com/user-attachments/assets/21fda153-2633-48b6-aa02-c54641943226" />
+<img width="992" height="624" alt="image" src="https://github.com/user-attachments/assets/e194389a-4955-41a0-8fe8-7a1d1c6efcf3" />
+<img width="1001" height="635" alt="image" src="https://github.com/user-attachments/assets/b21c05c4-9718-4579-a65d-e4b36580e958" />
+<img width="991" height="630" alt="image" src="https://github.com/user-attachments/assets/a3425f43-981d-4ef8-85fe-aea0187b5dca" />
+<img width="998" height="629" alt="image" src="https://github.com/user-attachments/assets/abb80ff0-a0ca-4b45-9987-bf5cfd81aea1" />
+
+
+
+
