@@ -265,6 +265,8 @@ Para garantizar la calidad del sistema, se definen los siguientes requisitos no 
 ## Modelado del dominio
 
 <img width="729" height="807" alt="image" src="https://github.com/user-attachments/assets/7d4a2157-e27e-4edb-b2f0-014d68d03f1f" />
+![Imagen de WhatsApp 2025-08-06 a las 16 12 03_5c0b27d3](https://github.com/user-attachments/assets/722fc3ae-018f-4bcc-8fb4-8a121f9a1453)
+
 
 ## Descripción de los componentes
 
