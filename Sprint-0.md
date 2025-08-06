@@ -285,6 +285,7 @@ Estos componentes trabajan en conjunto para brindar una plataforma robusta, adap
 |SQLite3|Base de datos relacional liviana, utilizada en fase de desarrollo por defecto en Django.|
 |Visual Studio Code|Editor de código fuente utilizado para escribir, organizar y depurar el código del proyecto. Soporta múltiples extensiones útiles para desarrollo con Django y Python.|
 |GitHub|Plataforma de control de versiones basada en Git, utilizada para alojar el repositorio del proyecto, colaborar en equipo y hacer seguimiento del desarrollo.|
+|Docker|Herramienta de virtualización ligera que permite contenerizar la aplicación, asegurando que funcione igual en cualquier entorno. Útil para pruebas y despliegue.|
 # Diseño de Interfaces
 ## Prototipo
 https://app.uizard.io/p/f5576bfa/preview
