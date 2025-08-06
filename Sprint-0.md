@@ -115,7 +115,55 @@ Las historias de usuario asignadas al **Sprint 1** se encuentran organizadas en 
 
 # Diseño de la Arquitectura 
 ## Alcance 
+El sistema está diseñado para cubrir integralmente las necesidades de una plataforma de comercio electrónico moderna, con un fuerte enfoque en la analítica del comportamiento del usuario, visualización de datos, personalización de la experiencia de compra y administración de reseñas. Se busca brindar tanto a los usuarios finales como a los administradores una experiencia completa, intuitiva y basada en datos reales.
+
+El alcance del sistema abarca:
+
+- Seguimiento de interacciones del usuario con los productos (vistas, clics, compras).
+- Historial de navegación y compras personalizado para cada usuario.
+- Sistema de reseñas y calificaciones.
+- Generación de reportes y visualizaciones interactivas.
+- Herramientas de análisis para administradores con filtros avanzados.
+- Visualización de métricas relevantes en tiempo real.
+- Seguridad en el acceso y protección de datos.
+
 ## Dimensiones del sistema y Requisitos no funcionales
+
+Las principales dimensiones que definen el sistema son:
+
+- **Interacción Usuario-Producto:** Captura automática de actividades del usuario en la plataforma.
+- **Persistencia de Datos de Usuario:** Historiales de navegación, búsquedas y compras almacenados para uso interno y personalización.
+- **Gestión de Opiniones:** Reseñas con calificación, ordenamiento por utilidad, fecha o puntuación.
+- **Análisis y Reportes:** Visualización de métricas clave sobre comportamiento y ventas.
+- **Panel Administrativo:** Interfaz de gestión con herramientas analíticas y filtros personalizados.
+- **Seguridad:** Autenticación de usuarios y protección de la información sensible.
+- **Modularidad y Escalabilidad:** Diseño orientado a módulos que permite expansión futura.
+
+### Requisitos No Funcionales
+
+Para garantizar la calidad del sistema, se definen los siguientes requisitos no funcionales:
+
+- **Rendimiento:**  
+  El sistema debe responder de forma ágil, incluso cuando múltiples usuarios estén interactuando de forma simultánea.
+
+- **Escalabilidad:**  
+  La arquitectura debe permitir el crecimiento en cantidad de usuarios, productos y volumen de datos, sin afectar la estabilidad del sistema.
+
+- **Seguridad:**  
+  Toda la información personal y de navegación debe almacenarse de manera segura. Se debe implementar autenticación de usuarios y protección contra accesos no autorizados.
+
+- **Disponibilidad:**  
+  El sistema debe estar disponible el 99.9% del tiempo, permitiendo el acceso desde diferentes dispositivos y navegadores.
+
+- **Mantenibilidad:**  
+  El código y la estructura del sistema deben permitir modificaciones, actualizaciones o incorporación de nuevas funcionalidades sin afectar el núcleo operativo.
+
+- **Compatibilidad:**  
+  El sistema debe funcionar correctamente en los principales navegadores web y adaptarse a diferentes tamaños de pantalla (responsive design).
+
+- **Usabilidad:**  
+  Las interfaces deben ser intuitivas y orientadas a una experiencia de usuario fluida, con navegación clara y accesible.
+
 ## Modelado del dominio
 
 <img width="729" height="807" alt="image" src="https://github.com/user-attachments/assets/7d4a2157-e27e-4edb-b2f0-014d68d03f1f" />
