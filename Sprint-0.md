@@ -37,6 +37,28 @@ Esta solución busca transformar la plataforma actual en un sistema más intelig
 
 ## Público objetivo y contexto 
 
+### Contexto
+
+En la actualidad, el comercio electrónico ha tomado un papel protagónico en el comportamiento de consumo de las personas. Las plataformas digitales ya no solo deben permitir la compra de productos, sino también ofrecer experiencias personalizadas, confiables y basadas en datos. La recolección de información sobre el comportamiento del usuario y la posibilidad de analizarla de manera visual y en tiempo real son ahora elementos clave para tomar decisiones comerciales acertadas.
+
+Este proyecto surge como respuesta a la necesidad de contar con una plataforma de comercio electrónico que no solo facilite la venta de productos, sino que también incorpore herramientas avanzadas de analítica, visualización de datos y sistemas sociales como reseñas y calificaciones. Todo esto con el objetivo de mejorar la experiencia del usuario y optimizar la toma de decisiones por parte de los administradores del sistema.
+
+### Público Objetivo
+
+El sistema está diseñado para atender las necesidades de dos grandes grupos de usuarios:
+
+#### 1. Usuarios finales (clientes)
+- Personas que compran productos a través de la plataforma.
+- Buscan una experiencia de navegación fluida, recomendaciones personalizadas y opiniones confiables de otros usuarios.
+- Necesitan acceder fácilmente a su historial de compras y consultar reseñas para tomar decisiones informadas.
+
+#### 2. Administradores del sistema
+- Encargados de gestionar el catálogo de productos, revisar métricas y optimizar estrategias comerciales.
+- Requieren herramientas que les permitan visualizar comportamientos de los usuarios, filtrar datos por criterios específicos y generar reportes de rendimiento de productos.
+- Necesitan un entorno seguro, con interfaces de fácil uso, para tomar decisiones basadas en datos actualizados.
+
+Este enfoque dual permite que tanto los usuarios como los administradores se beneficien de una plataforma robusta, dinámica y centrada en los datos.
+
 ## Descripción del proceso de interacción 
 ### Usuario visitante (no autenticado)
 * Entra a la plataforma desde la página principal.
