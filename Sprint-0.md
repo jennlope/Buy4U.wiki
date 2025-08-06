@@ -152,6 +152,14 @@ Interacción registrada cuando un usuario accede a la página de un producto o s
 
 **RF 9:** El sistema debe permitir a los usuarios ordenar las reseñas por fecha (más recientes), calificación (más alta/baja) y utilidad.
 
+**RF 10:** La plataforma debe generar reportes detallados y personalizables sobre el rendimiento financiero.
+
+**RF 11:**  El sistema debe identificar y mostrar de forma clara qué productos son los más vendidos en un período determinado.
+
+**RF 12:**  Para mantener la trazabilidad, el sistema debe registrar cada movimiento de inventario, incluyendo entradas (nuevos productos) y salidas (ventas o devoluciones).
+
+**RF 13:**  El sistema debe permitir la organización de los productos en categorías y subcategorías (por ejemplo, "Smartphones", "Accesorios", "iPhone", "Samsung")
+
 ## Exploración de antecedentes 
 
 ### 1. Amazon
