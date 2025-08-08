@@ -48,7 +48,7 @@ Esta solución busca transformar la plataforma actual en un sistema más intelig
 ## Personas y roles del proyecto 
 | Integrante | Correo Institucional | Rol |
 |---|---|---|
-| Jennifer Andrea López Gómez |jalopezg4@eafit.edu.co|Analista-Desarrollador|
+| Jennifer Andrea López Gómez |jalopezg4@eafit.edu.co|Arquitecto-Desarrollador|
 | Juan Manuel Zapata Olaya | jmzapatao@eafit.edu.co |  Scrum Master-Desarrollador |
 | Andru Yohanes Quiroz Ochoa | ayquirozo@eafit.edu.co | Tester-Desarrollador |
 
