@@ -52,7 +52,7 @@ Esta solución busca transformar la plataforma actual en un sistema más intelig
 | Integrante | Correo Institucional | Rol |
 |---|---|---|
 | Jennifer Andrea López Gómez |jalopezg4@eafit.edu.co|Analista-Desarrollador|
-| Juan Manuel Zapata Olaya | jmzapatao@eafit.edu.co | Stakeholder-Desarrollador |
+| Juan Manuel Zapata Olaya | jmzapatao@eafit.edu.co |  Scrum Master-Desarrollador |
 | Andru Yohanes Quiroz Ochoa | ayquirozo@eafit.edu.co | Tester-Desarrollador |
 
 ## Público objetivo y contexto 
