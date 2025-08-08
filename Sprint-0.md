@@ -1,35 +1,32 @@
 # Sección 1. Generalidades del Proyecto
 ## Descripción del Problema y Solución Software
 
-### Análisis del Problema Detectado
-
-# Análisis de la plataforma de comercio electrónico: Oportunidades de mejora
-
+## Análisis del Problema Detectado: Oportunidades de mejora
 
 Tras una revisión del funcionamiento actual de la plataforma de comercio electrónico, se identificaron diversas oportunidades de mejora en áreas críticas como la **experiencia del usuario (UX)**, la **recolección y análisis de datos**, y la **gestión financiera**. A continuación, se detallan los hallazgos y el impacto potencial de no abordar estas deficiencias.
 
 
-## 1. Experiencia de usuario y personalización
+### 1. Experiencia de usuario y personalización
 
 Actualmente, el sistema no registra automáticamente las interacciones de los usuarios con los productos (clics, tiempo en página, adiciones al carrito). Esta limitación impide entender el comportamiento real de los clientes. Como resultado, la **tasa de conversión (CR)** de la plataforma se sitúa en un **1.5%**, por debajo del promedio de la industria que oscila entre el **2% y 3%**.
 
 Además, la ausencia de un historial de navegación y búsqueda personalizado impide ofrecer recomendaciones ajustadas a los intereses del usuario. Esto afecta negativamente las ventas cruzadas y las ventas adicionales. Un estudio de McKinsey & Company reveló que las **recomendaciones personalizadas pueden aumentar los ingresos hasta en un 20%**. La falta de esta funcionalidad nos hace perder una oportunidad significativa de crecimiento.
 
 
-## 2. Recolección y análisis de datos
+### 2. Recolección y análisis de datos
 
 Se evidenció la ausencia de mecanismos para visualizar gráficamente el rendimiento de los productos y las tendencias de compra. Esto dificulta la toma de decisiones estratégicas. Por ejemplo, el equipo administrativo no puede identificar fácilmente los productos con mayor demanda, lo que provoca que **el 30% del inventario no se mueva en un trimestre**, generando costos de almacenamiento innecesarios.
 
 La incapacidad para analizar el **comportamiento del cliente** también impacta directamente en las campañas de marketing. Sin datos claros, el **costo de adquisición de cliente (CAC)** se eleva en un **15%** respecto al promedio de la industria, ya que las campañas no están optimizadas para los segmentos de audiencia más rentables.
 
 
-## 3. Gestión de reseñas y reputación
+### 3. Gestión de reseñas y reputación
 
 El sistema actual no permite una gestión eficiente de las reseñas de productos, ni presenta información clave como calificaciones promedio o filtros útiles. Esta deficiencia es crítica, ya que **el 93% de los consumidores leen reseñas online antes de tomar una decisión de compra**, según un informe de BrightLocal.
 
 La falta de visibilidad y organización de las reseñas de clientes, que en la plataforma son **menos del 5% del total de las transacciones**, genera una pérdida de confianza y credibilidad. Una gestión adecuada de las reseñas podría aumentar las ventas en un **18%**, ya que los clientes potenciales se sentirían más seguros al tomar su decisión.
 
-### Solución Software Propuesta
+## Solución Software Propuesta
 
 Como respuesta a los hallazgos anteriores, se propone el desarrollo e implementación de una solución software integral enfocada en tres pilares: analítica de usuario, visualización de datos y experiencia social de compra. Esta solución estará integrada directamente a la plataforma de comercio electrónico de la empresa.
 
