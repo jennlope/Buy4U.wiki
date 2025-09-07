@@ -21,7 +21,7 @@
 
 # Sección 3. Análisis del Mercado
 
-| Tema                  | Respuesta                                                                 |
+| Sección 3                  | Análisis del Mercado                                                                 |
 |-----------------------|----------------------------------------------------------------------------|
 | **Investigación de mercado** | El mercado de smartphones en Medellín tiene un 85% de penetración, con gran crecimiento del comercio electrónico tras la pandemia. La demanda estimada es de 500.000 celulares al año. |
 | **Segmentación del mercado** | Dos segmentos principales: <br> 1) Consumidores en Medellín que buscan comprar celulares nuevos o usados de forma segura y conveniente. <br> 2) Vendedores (tiendas, distribuidores y particulares) que desean ampliar sus ventas online. |
@@ -31,7 +31,7 @@
 
 # Sección 4. Producto o Servicio
 
-| Tema                     | Respuesta                                                                 |
+| Sección 4                    | Producto o Servicio                                                                |
 |--------------------------|----------------------------------------------------------------------------|
 | **Descripción del Producto / Servicio** | Marketplace especializado en celulares con buscador avanzado, reseñas de usuarios, comparaciones de productos, pasarelas de pago seguras y seguimiento de pedidos en tiempo real. |
 | **Propuesta de Valor**   | Ofrecer una experiencia de compra confiable, especializada y personalizada para compradores, y analítica avanzada para vendedores. |
@@ -40,7 +40,7 @@
 
 # Sección 5. Implementación
 
-| Tema            | Respuesta                                                                 |
+| Sección 5            | Implementación                                                                |
 |-----------------|----------------------------------------------------------------------------|
 | **Cronograma**  | Pre-lanzamiento: validación del producto, obtención de permisos, pruebas piloto y lanzamiento de la plataforma. <br> Primer año: alcanzar 5.000 usuarios y $50,000 en ventas. <br> A 5 años: expansión de productos, presencia en 3 ciudades, lanzamiento de app y estudio de internacionalización. |
 | **Hitos Clave** | Año 1: punto de equilibrio y consolidación. <br> Año 2: expansión de productos y servicios. <br> Año 3: expansión geográfica. <br> Año 4: lanzamiento de la app móvil. <br> Año 5: estudio de internacionalización. |
