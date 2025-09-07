@@ -3,10 +3,10 @@
 | Sección 1 | Resumen Ejecutivo |
 |-----------------------------|----------------------------------------------------------------------------|
 | **Descripción del Negocio** | BUY4U es un marketplace especializado en celulares en Medellín, que busca transformar la compra y venta con un ecosistema digital confiable y eficiente. |
-| **Fundadores / Equipo de Gestión** | El equipo cuenta con experiencia en desarrollo de paginas web. Entre sus integrantes se encuentran personas habilidosas tanto en la creacion de back como front |
-| **Productos / Servicios**   | Plataforma web de compraventa de celulares, con comparaciones de modelos, reseñas de usuarios, pagos seguros, recomendaciones personalizadas y herramientas de analítica para vendedores. |
+| **Fundadores / Equipo de Gestión** | El equipo cuenta con experiencia en desarrollo de paginas web. Entre sus integrantes se encuentran personas habilidosas tanto en la creacion de back como front. |
+| **Productos / Servicios**   | Pagina web de compraventa de celulares, con comparaciones de modelos, reseñas de usuarios, pagos seguros, recomendaciones personalizadas y herramientas de analítica para vendedores. |
 | **Mercado Objetivo**        | Consumidores en Medellín que buscan celulares nuevos o usados de forma segura y vendedores (tiendas, distribuidores y particulares) que desean expandir su alcance online. |
-| **Competencia**             | Mercado Libre, Alkosto, Claro Online y tiendas de barrio. BUY4U se diferencia por su especialización y herramientas de analítica avanzada. |
+| **Competencia**             | Mercado Libre, Alkosto, Claro Online y tiendas de barrio. BUY4U se diferencia por su especialización en el nicho de la compraventa de celulares y herramientas de analítica avanzada. |
 | **Objetivos a Corto y Largo Plazo** | Corto plazo: consolidar la plataforma y alcanzar el punto de equilibrio. <br> Largo plazo: expandirse a nuevas ciudades, incluir accesorios y servicios, desarrollar una app móvil y explorar internacionalización. |
 
 
@@ -14,9 +14,9 @@
 
 | Sección 2               | Descripción del Negocio                                                            |
 |--------------------|----------------------------------------------------------------------------|
-| **Historia y Antecedentes** | Surge como respuesta a la desconfianza en la compra-venta de celulares y la fragmentación del mercado online. Actualmente en fase de prototipo funcional con ventas iniciales prometedoras. |
+| **Historia y Antecedentes** | Inicio como un proyecto de universidad buscando mejorar la compra y venta de celulares en medellín por medio de una app especializada para este fin. |
 | **Misión y Visión**| Misión: Ser el marketplace líder y de confianza en celulares, simplificando la compra y venta con una plataforma intuitiva y analítica avanzada. <br> Visión: Convertirse en sinónimo de calidad, confianza y eficiencia en el mercado de tecnología móvil. |
-| **Valores**        | Confianza, innovación, eficiencia, transparencia, orientación al cliente, crecimiento sostenible y cultura colaborativa. |
+| **Valores**        | Confianza, innovación, eficiencia, transparencia, orientación al cliente y cultura colaborativa. |
 
 
 # Sección 3. Análisis del Mercado
@@ -26,7 +26,7 @@
 | **Investigación de mercado** | El mercado de smartphones en Medellín tiene un 85% de penetración, con gran crecimiento del comercio electrónico tras la pandemia. La demanda estimada es de 500.000 celulares al año. |
 | **Segmentación del mercado** | Dos segmentos principales: <br> 1) Consumidores en Medellín que buscan comprar celulares nuevos o usados de forma segura y conveniente. <br> 2) Vendedores (tiendas, distribuidores y particulares) que desean ampliar sus ventas online. |
 | **Clientes Objetivo** | Buyer Persona 1: Estudiantes universitarios tech-savvy (18-24 años). <br> Buyer Persona 2: Profesionales conectados (25-35 años). <br> Buyer Persona 3: Emprendedores digitales (30-45 años). |
-| **Análisis de Competencia** | Mercado Libre (marketplace generalista, masivo), Alkosto (cadena con promociones agresivas), Claro Online (planes integrados), tiendas de barrio (precios bajos y cercanía). Brecha a aprovechar: especialización en celulares y analítica avanzada para vendedores. |
+| **Análisis de Competencia** | El panorama competitivo de BUY4U en Medellín está dominado por cuatro actores principales: Mercado Libre, un marketplace generalista y masivo que, aunque goza de gran alcance y confianza, diluye la experiencia en celulares; Alkosto, con su fuerte presencia física y online respaldada por promociones agresivas y financiamiento, pero con poca especialización en dispositivos móviles; Claro Online, que integra la venta de celulares a sus planes de telefonía, ofreciendo confianza y descuentos exclusivos a sus clientes, aunque con precios más altos y menor variedad independiente; y las tiendas de barrio, que compiten con cercanía y precios bajos, pero carecen de formalidad, garantías sólidas y plataformas digitales robustas. |
 
 
 # Sección 4. Producto o Servicio
