@@ -1,6 +1,6 @@
 # Sección 1. Resumen Ejecutivo
 
-| Resumen Ejecutivo | |
+| Sección 1 | Resumen Ejecutivo |
 |-----------------------------|----------------------------------------------------------------------------|
 | **Descripción del Negocio** | BUY4U es un marketplace especializado en celulares en Medellín, que busca transformar la compra y venta con un ecosistema digital confiable y eficiente. |
 | **Fundadores / Equipo de Gestión** | El equipo cuenta con experiencia en desarrollo de plataformas digitales, marketing y gestión de negocios. Actualmente se busca ampliar el equipo con especialistas en ventas y publicidad. |
