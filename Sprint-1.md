@@ -3,7 +3,7 @@
 | Sección 1 | Resumen Ejecutivo |
 |-----------------------------|----------------------------------------------------------------------------|
 | **Descripción del Negocio** | BUY4U es un marketplace especializado en celulares en Medellín, que busca transformar la compra y venta con un ecosistema digital confiable y eficiente. |
-| **Fundadores / Equipo de Gestión** | El equipo cuenta con experiencia en desarrollo de paginas web y programación. |
+| **Fundadores / Equipo de Gestión** | El equipo cuenta con experiencia en desarrollo de paginas web. Entre sus integrantes se encuentran personas habilidosas tanto en la creacion de back como front |
 | **Productos / Servicios**   | Plataforma web de compraventa de celulares, con comparaciones de modelos, reseñas de usuarios, pagos seguros, recomendaciones personalizadas y herramientas de analítica para vendedores. |
 | **Mercado Objetivo**        | Consumidores en Medellín que buscan celulares nuevos o usados de forma segura y vendedores (tiendas, distribuidores y particulares) que desean expandir su alcance online. |
 | **Competencia**             | Mercado Libre, Alkosto, Claro Online y tiendas de barrio. BUY4U se diferencia por su especialización y herramientas de analítica avanzada. |
