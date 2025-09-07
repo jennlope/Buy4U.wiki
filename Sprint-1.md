@@ -33,7 +33,7 @@
 
 | Sección 4                    | Producto o Servicio                                                                |
 |--------------------------|----------------------------------------------------------------------------|
-| **Descripción del Producto / Servicio** | Marketplace especializado en celulares con buscador avanzado, reseñas de usuarios, comparaciones de productos, pasarelas de pago seguras y seguimiento de pedidos en tiempo real. |
+| **Descripción del Producto / Servicio** | Marketplace especializado en celulares con buscador avanzado, reseñas de usuarios, comparaciones de productos y graficas para facilitar la analitica. |
 | **Propuesta de Valor**   | Ofrecer una experiencia de compra confiable, especializada y personalizada para compradores, y analítica avanzada para vendedores. |
 | **Ciclo de Vida del Producto** | Fase inicial: prototipo funcional con ventas beta. <br> A mediano plazo: consolidación en Medellín, ampliación de oferta a accesorios y servicios. <br> A largo plazo: expansión nacional, desarrollo de app móvil y posibilidad de internacionalización. |
 
