@@ -1,47 +1,47 @@
 # Sección 1. Resumen Ejecutivo
 
-| Tema                        | Preguntas Guía                                                                 |
-|-----------------------------|--------------------------------------------------------------------------------|
-| **Descripción del Negocio** | ¿Qué tan concisa es la descripción del negocio?<br>¿Está claramente presentado su propósito? |
-| **Fundadores / Equipo de Gestión** | ¿Experiencia relevante del equipo?<br>¿Conocen y comprenden sus responsabilidades y habilidades? |
-| **Productos / Servicios**   | ¿Están claramente descritos los productos/servicios?<br>¿Qué los diferencia en el mercado? |
-| **Mercado Objetivo**        | ¿Está claramente identificado?<br>¿Está respaldado por datos y análisis objetivos? |
-| **Competencia**             | ¿Se identifican competidores relevantes?<br>¿Cómo se planea competir contra ellos? |
-| **Objetivos a Corto y Largo Plazo** | ¿Claridad y realismo en los objetivos establecidos?<br>¿Están alineados a corto y largo plazo? |
+| RESUMEN EJECUTIVO                                                           |
+|-----------------------------|----------------------------------------------------------------------------|
+| **Descripción del Negocio** | BUY4U es un marketplace especializado en celulares en Medellín, que busca transformar la compra y venta con un ecosistema digital confiable y eficiente. |
+| **Fundadores / Equipo de Gestión** | El equipo cuenta con experiencia en desarrollo de plataformas digitales, marketing y gestión de negocios. Actualmente se busca ampliar el equipo con especialistas en ventas y publicidad. |
+| **Productos / Servicios**   | Plataforma web de compraventa de celulares, con comparaciones de modelos, reseñas de usuarios, pagos seguros, recomendaciones personalizadas y herramientas de analítica para vendedores. |
+| **Mercado Objetivo**        | Consumidores en Medellín que buscan celulares nuevos o usados de forma segura y vendedores (tiendas, distribuidores y particulares) que desean expandir su alcance online. |
+| **Competencia**             | Mercado Libre, Alkosto, Claro Online y tiendas de barrio. BUY4U se diferencia por su especialización y herramientas de analítica avanzada. |
+| **Objetivos a Corto y Largo Plazo** | Corto plazo: consolidar la plataforma y alcanzar el punto de equilibrio. <br> Largo plazo: expandirse a nuevas ciudades, incluir accesorios y servicios, desarrollar una app móvil y explorar internacionalización. |
 
 
 # Sección 2. Descripción del Negocio
 
-| Tema               | Preguntas Guía                                                                 |
-|--------------------|--------------------------------------------------------------------------------|
-| **Historia y Antecedentes** | ¿Cuáles son los hitos más importantes en el desarrollo del negocio?<br>¿Qué impacto tuvieron? |
-| **Misión y Visión**| ¿Claridad en la propuesta de valor?<br>¿Demuestra una visión realista, alcanzable y operativa? |
-| **Valores**        | ¿Qué valores se promueven?<br>¿Se reflejan en la cultura organizacional? |
+| Tema               | Respuesta                                                                 |
+|--------------------|----------------------------------------------------------------------------|
+| **Historia y Antecedentes** | Surge como respuesta a la desconfianza en la compra-venta de celulares y la fragmentación del mercado online. Actualmente en fase de prototipo funcional con ventas iniciales prometedoras. |
+| **Misión y Visión**| Misión: Ser el marketplace líder y de confianza en celulares, simplificando la compra y venta con una plataforma intuitiva y analítica avanzada. <br> Visión: Convertirse en sinónimo de calidad, confianza y eficiencia en el mercado de tecnología móvil. |
+| **Valores**        | Confianza, innovación, eficiencia, transparencia, orientación al cliente, crecimiento sostenible y cultura colaborativa. |
 
 
 # Sección 3. Análisis del Mercado
 
-| Tema                  | Preguntas Guía                                                                 |
-|-----------------------|--------------------------------------------------------------------------------|
-| **Investigación de mercado** | ¿Profundidad y amplitud de la investigación?<br>¿Qué tan actuales son las fuentes? |
-| **Segmentación del mercado** | ¿Se identifican segmentos específicos?<br>¿Se analizan sus necesidades, tamaño y evolución? |
-| **Clientes Objetivo** | ¿Claridad en la descripción de los clientes?<br>¿Se cuantifica y perfila correctamente? |
-| **Análisis de Competencia** | ¿Comparación objetiva con los competidores?<br>¿Se identifican puntos fuertes y débiles? |
+| Tema                  | Respuesta                                                                 |
+|-----------------------|----------------------------------------------------------------------------|
+| **Investigación de mercado** | El mercado de smartphones en Medellín tiene un 85% de penetración, con gran crecimiento del comercio electrónico tras la pandemia. La demanda estimada es de 500.000 celulares al año. |
+| **Segmentación del mercado** | Dos segmentos principales: <br> 1) Consumidores en Medellín que buscan comprar celulares nuevos o usados de forma segura y conveniente. <br> 2) Vendedores (tiendas, distribuidores y particulares) que desean ampliar sus ventas online. |
+| **Clientes Objetivo** | Buyer Persona 1: Estudiantes universitarios tech-savvy (18-24 años). <br> Buyer Persona 2: Profesionales conectados (25-35 años). <br> Buyer Persona 3: Emprendedores digitales (30-45 años). |
+| **Análisis de Competencia** | Mercado Libre (marketplace generalista, masivo), Alkosto (cadena con promociones agresivas), Claro Online (planes integrados), tiendas de barrio (precios bajos y cercanía). Brecha a aprovechar: especialización en celulares y analítica avanzada para vendedores. |
 
 
 # Sección 4. Producto o Servicio
 
-| Tema                     | Preguntas Guía                                                                 |
-|--------------------------|--------------------------------------------------------------------------------|
-| **Descripción del Producto / Servicio** | ¿Claridad en las características y funcionalidades?<br>¿Se explican los beneficios para el cliente? |
-| **Propuesta de Valor**   | ¿Está clara la propuesta de valor?<br>¿Se explica qué diferencia al producto del resto? |
-| **Ciclo de Vida del Producto** | ¿Se identifican etapas del ciclo de vida?<br>¿Se describe cómo se adaptará con el paso del tiempo? |
+| Tema                     | Respuesta                                                                 |
+|--------------------------|----------------------------------------------------------------------------|
+| **Descripción del Producto / Servicio** | Marketplace especializado en celulares con buscador avanzado, reseñas de usuarios, comparaciones de productos, pasarelas de pago seguras y seguimiento de pedidos en tiempo real. |
+| **Propuesta de Valor**   | Ofrecer una experiencia de compra confiable, especializada y personalizada para compradores, y analítica avanzada para vendedores. |
+| **Ciclo de Vida del Producto** | Fase inicial: prototipo funcional con ventas beta. <br> A mediano plazo: consolidación en Medellín, ampliación de oferta a accesorios y servicios. <br> A largo plazo: expansión nacional, desarrollo de app móvil y posibilidad de internacionalización. |
 
 
 # Sección 5. Implementación
 
-| Tema            | Preguntas Guía                                                                 |
-|-----------------|--------------------------------------------------------------------------------|
-| **Cronograma**  | ¿Se incluye un cronograma claro?<br>¿Se identifican fases y se asignan plazos? |
-| **Hitos Clave** | ¿Se mencionan hitos alcanzables y realistas?<br>¿Cómo se evaluarán los avances? |
-| **Recursos Necesarios** | ¿Se identifican los recursos necesarios?<br>¿Se justifica adecuadamente cada recurso? |
+| Tema            | Respuesta                                                                 |
+|-----------------|----------------------------------------------------------------------------|
+| **Cronograma**  | Pre-lanzamiento: validación del producto, obtención de permisos, pruebas piloto y lanzamiento de la plataforma. <br> Primer año: alcanzar 5.000 usuarios y $50,000 en ventas. <br> A 5 años: expansión de productos, presencia en 3 ciudades, lanzamiento de app y estudio de internacionalización. |
+| **Hitos Clave** | Año 1: punto de equilibrio y consolidación. <br> Año 2: expansión de productos y servicios. <br> Año 3: expansión geográfica. <br> Año 4: lanzamiento de la app móvil. <br> Año 5: estudio de internacionalización. |
+| **Recursos Necesarios** | Inversión inicial de $200 millones COP, talento humano en desarrollo web, marketing, ventas y atención al cliente, alianzas con proveedores y empresas de logística, y campañas de marketing digital. |
