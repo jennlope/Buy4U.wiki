@@ -12,7 +12,7 @@
 
 # Sección 2. Descripción del Negocio
 
-| Tema               | Respuesta                                                                 |
+| Sección 2               | Descripción del Negocio                                                            |
 |--------------------|----------------------------------------------------------------------------|
 | **Historia y Antecedentes** | Surge como respuesta a la desconfianza en la compra-venta de celulares y la fragmentación del mercado online. Actualmente en fase de prototipo funcional con ventas iniciales prometedoras. |
 | **Misión y Visión**| Misión: Ser el marketplace líder y de confianza en celulares, simplificando la compra y venta con una plataforma intuitiva y analítica avanzada. <br> Visión: Convertirse en sinónimo de calidad, confianza y eficiencia en el mercado de tecnología móvil. |
