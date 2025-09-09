@@ -49,7 +49,7 @@
 
 # Desarrollo de codigo
 
-| Desarrollo            |                     del codigo                                           |
+| **Desarrollo**            |                     **Del Codigo**                                           |
 |-----------------|----------------------------------------------------------------------------|
 | **Cumplimiento Funcional** | Sí, todas las historias de usuario definidas para el Sprint 1 fueron implementadas de manera exitosa en el MVP1, cumpliendo con los criterios de aceptación establecidos y sin presentar inconvenientes durante su desarrollo. |
 | **Gestión técnica del desarrollo**| Sí, se hizo un uso adecuado de las herramientas de desarrollo, en particular Git, sin inconvenientes. Todo el código correspondiente al MVP1 fue gestionado de manera correcta mediante control de versiones y se encuentra completamente consolidado en el repositorio de GitHub. |
