@@ -45,3 +45,12 @@
 | **Cronograma**  | Pre-lanzamiento: validación del producto, obtención de permisos, pruebas piloto y lanzamiento de la pagina web. <br> Primer año: alcanzar 50.000 usuarios y $50,000,000 en ventas. <br> A 5 años: expansión de productos, presencia en 3 ciudades, lanzamiento de app y estudio de internacionalización. |
 | **Hitos Clave** | Año 1: punto de equilibrio y consolidación. <br> Año 2: expansión de productos y servicios. <br> Año 3: expansión geográfica. <br> Año 4: lanzamiento de la app móvil. <br> Año 5: estudio de internacionalización. |
 | **Recursos Necesarios** | Con un presupuesto inicial de $20 millones COP, se propone asignar $3 millones (15%) a la contratación de un pentester que garantice la seguridad de la página, $6 millones (30%) a campañas de marketing digital para atraer usuarios y posicionar la marca, $4 millones (20%) a ventas y atención al cliente para asegurar confianza y soporte oportuno, $3 millones (15%) al establecimiento de alianzas con proveedores y empresas de logística, $2 millones (10%) a la gestión de marketing interno mediante un community manager freelance, y finalmente $2 millones (10%) a un fondo de contingencia y mejoras técnicas. Esta distribución prioriza la construcción de confianza y visibilidad en el mercado, asegurando a la vez la sostenibilidad operativa y la capacidad de respuesta del negocio. |
+
+
+##Desarrollo de codigo
+
+| Desarrollo del codigo            |                                                               |
+|-----------------|----------------------------------------------------------------------------|
+| **Cumplimiento Funcional** | Sí, todas las historias de usuario definidas para el Sprint 1 fueron implementadas de manera exitosa en el MVP1, cumpliendo con los criterios de aceptación establecidos y sin presentar inconvenientes durante su desarrollo. |
+| **Gestión técnica del desarrollo**| Sí, se hizo un uso adecuado de las herramientas de desarrollo, en particular Git, sin inconvenientes. Todo el código correspondiente al MVP1 fue gestionado de manera correcta mediante control de versiones y se encuentra completamente consolidado en el repositorio de GitHub. |
+
