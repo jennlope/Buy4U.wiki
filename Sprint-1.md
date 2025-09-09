@@ -47,10 +47,42 @@
 | **Recursos Necesarios** | Con un presupuesto inicial de $20 millones COP, se propone asignar $3 millones (15%) a la contratación de un pentester que garantice la seguridad de la página, $6 millones (30%) a campañas de marketing digital para atraer usuarios y posicionar la marca, $4 millones (20%) a ventas y atención al cliente para asegurar confianza y soporte oportuno, $3 millones (15%) al establecimiento de alianzas con proveedores y empresas de logística, $2 millones (10%) a la gestión de marketing interno mediante un community manager freelance, y finalmente $2 millones (10%) a un fondo de contingencia y mejoras técnicas. Esta distribución prioriza la construcción de confianza y visibilidad en el mercado, asegurando a la vez la sostenibilidad operativa y la capacidad de respuesta del negocio. |
 
 
-# Desarrollo de codigo
+# 2.Desarrollo de codigo
 
 | **Desarrollo**            |                     **Del Codigo**                                           |
 |-----------------|----------------------------------------------------------------------------|
 | **Cumplimiento Funcional** | Sí, todas las historias de usuario definidas para el Sprint 1 fueron implementadas de manera exitosa en el MVP1, cumpliendo con los criterios de aceptación establecidos y sin presentar inconvenientes durante su desarrollo. |
 | **Gestión técnica del desarrollo**| Sí, se hizo un uso adecuado de las herramientas de desarrollo, en particular Git, sin inconvenientes. Todo el código correspondiente al MVP1 fue gestionado de manera correcta mediante control de versiones y se encuentra completamente consolidado en el repositorio de GitHub. |
 
+# Extras
+## Estrategia de branching: GitHub Flow
+
+**Usamos GitHub Flow porque:**
+* Tenemos un solo entorno estable (rama main) y despliegues simples.
+* Favorece ciclos cortos: cada Historia de Usuario (HU) vive en su rama, se integra vía Pull Request (PR) y se fusiona cuando pasa revisión.
+* Es más ligero que GitFlow (no necesitamos ramas develop/release) y menos estricto que Trunk Based Development (donde se fuerza a fusionar a main varias veces al día con feature flags).
+
+**Principios**
+* main siempre es estable y desplegable.
+* Cada cambio significativo inicia en una rama corta creada desde main.
+* Todo cambio entra por Pull Request con revisión de pares.
+* Merge preferido: Squash & Merge para mantener un historial limpio.
+* Se permiten hotfixes desde main cuando sea necesario, con PR corto.
+
+**Convenciones**
+* Ramas
+> * feature/HUxx-descripcion-corta
+> * hotfix/breve-descripcion (para urgencias)
+
+* PRs
+> * Título: HUxx – Título corto
+> * Descripción: Resumen, cambios, criterios de aceptación, evidencia.
+> * Cierre automático: Closes #xx
+
+**Justificación frente a otras estrategias**
+
+* **GitFlow:** añade ramas develop, release y hotfix; es útil para versiones múltiples y ciclos largos. En este proyecto añade complejidad innecesaria.
+
+* **Trunk Based Development:** favorece commits frecuentes directamente a trunk con feature flags. Requiere disciplina alta y pipeline estricto; nuestro equipo se beneficia más de PRs con revisión y ramas cortas.
+
+* **GitHub Flow:** balance ideal de simplicidad + control para un ritmo de HU por PR, con main como única rama larga.
