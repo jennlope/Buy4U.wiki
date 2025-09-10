@@ -56,7 +56,243 @@
 
 # 3. Diseño de casos de Pruebas Funcionales
 
+### HU01 - Como administrador, quiero que el sistema registre automáticamente las interacciones de los usuarios con los productos para analizarlos luego.
 
+#### Paso 1: Expandir Criterios de Aceptación
+
+* **CA-01.1 (Registro de vista de producto):**
+    * **Dada** la situación de que un usuario ha iniciado sesión y visita la página de un producto, **cuándo** la página carga por completo, **debe** crearse un registro en la base de datos que asocie el `user_id`, el `product_id` y un `timestamp` del evento "vista".
+* **CA-01.2 (Registro de clic en "Comprar"):**
+    * **Dada** la situación de que un usuario está en la página de un producto, **cuándo** hace clic en el botón "Comprar", **debe** crearse un registro en la base de datos para el evento "clic\_compra".
+
+#### Paso 2: Diseñar los Casos de Prueba (CP)
+
+* **CP01-001: Verificar registro de evento "vista" de producto.**
+    * **Asociado a:** HU01, CA-01.1
+    * **Precondiciones:** Existe un usuario con `user_id=X` y un producto con `product_id=Y`. El usuario ha iniciado sesión.
+    * **Pasos:**
+        1.  El usuario `X` navega a la página del producto `Y`.
+        2.  Esperar a que la página cargue por completo.
+        3.  Consultar la tabla de eventos en la base de datos.
+    * **Resultado Esperado:** Se encuentra un nuevo registro con `user_id=X`, `product_id=Y`, `event_type='view'`, y un `timestamp` actual.
+
+* **CP01-002: Verificar registro de evento "clic en comprar".**
+    * **Asociado a:** HU01, CA-01.2
+    * **Precondiciones:** Existe un usuario con `user_id=X` y un producto con `product_id=Y`. El usuario ha iniciado sesión y está en la página del producto `Y`.
+    * **Pasos:**
+        1.  El usuario `X` hace clic en el botón "Comprar" del producto `Y`.
+        2.  Consultar la tabla de eventos en la base de datos.
+    * **Resultado Esperado:** Se encuentra un nuevo registro con `user_id=X`, `product_id=Y`, `event_type='click_compra'`, y un `timestamp` actual.
+
+---
+
+### HU02 - Como sistema, quiero almacenar el historial de navegación de cada usuario para ofrecer análisis personalizados.
+
+#### Paso 1: Expandir Criterios de Aceptación
+
+* **CA-02.1 (Registro de múltiples visitas):**
+    * **Dada** la situación de que un usuario navega por 3 productos diferentes (A, B y C) en una misma sesión, **cuándo** se revisa su historial en la base de datos, **debe** existir un registro de visita para cada uno de esos productos.
+
+#### Paso 2: Diseñar los Casos de Prueba (CP)
+
+* **CP02-001: Verificar almacenamiento de historial de navegación múltiple.**
+    * **Asociado a:** HU02, CA-02.1
+    * **Precondiciones:** Existe un usuario con `user_id=X`. Existen los productos A, B y C. El usuario ha iniciado sesión.
+    * **Pasos:**
+        1.  El usuario `X` visita la página del producto A.
+        2.  Luego, visita la página del producto B.
+        3.  Finalmente, visita la página del producto C.
+        4.  Consultar la tabla del historial de navegación para el usuario `X`.
+    * **Resultado Esperado:** La consulta devuelve 3 registros distintos, uno por cada visita a los productos A, B y C, asociados al `user_id=X`.
+
+---
+
+### HU03 - Como usuario, quiero ver el historial de mis compras para llevar seguimiento de mis adquisiciones.
+
+#### Paso 1: Expandir Criterios de Aceptación
+
+* **CA-03.1 (Usuario con compras):**
+    * **Dada** la situación de que un usuario con compras previas visita su página de "Historial de compras", **cuándo** la página carga, **debe** ver una lista de sus compras ordenadas por fecha, de la más reciente a la más antigua.
+* **CA-03.2 (Usuario sin compras):**
+    * **Dada** la situación de que un usuario sin compras previas visita su página de "Historial de compras", **cuándo** la página carga, **debe** ver un mensaje indicando que aún no tiene compras.
+
+#### Paso 2: Diseñar los Casos de Prueba (CP)
+
+* **CP03-001: Verificar visualización de historial de compras ordenado.**
+    * **Asociado a:** HU03, CA-03.1
+    * **Precondiciones:** El usuario ha iniciado sesión y ha realizado al menos 2 compras en fechas diferentes (Compra A ayer, Compra B hoy).
+    * **Pasos:**
+        1.  El usuario navega a la sección "Mi Cuenta".
+        2.  Hace clic en "Historial de Compras".
+    * **Resultado Esperado:** Se muestra una lista de compras. La Compra B (de hoy) aparece antes que la Compra A (de ayer). Cada ítem muestra producto, precio y fecha.
+
+* **CP03-002: Verificar estado vacío del historial de compras.**
+    * **Asociado a:** HU03, CA-03.2
+    * **Precondiciones:** El usuario ha iniciado sesión y nunca ha realizado una compra.
+    * **Pasos:**
+        1.  El usuario navega a la sección "Mi Cuenta".
+        2.  Hace clic en "Historial de Compras".
+    * **Resultado Esperado:** La página muestra un mensaje claro, como "Aún no has realizado ninguna compra", en lugar de una tabla vacía.
+
+---
+
+### HU06 - Como usuario registrado, quiero dejar una reseña escrita sobre un producto para compartir mi experiencia.
+
+#### Paso 1: Expandir Criterios de Aceptación
+
+* **CA-06.1 (Usuario que compró):**
+    * **Dada** la situación de que un usuario que **sí compró** el producto visita la página del mismo, **cuándo** busca la sección de reseñas, **debe** ver el formulario para dejar una reseña.
+* **CA-06.2 (Usuario que no compró):**
+    * **Dada** la situación de que un usuario que **no ha comprado** el producto visita la página, **cuándo** busca la sección de reseñas, **no debe** ver el formulario para dejar una reseña.
+
+#### Paso 2: Diseñar los Casos de Prueba (CP)
+
+* **CP06-001: Verificar que el comprador puede ver el formulario de reseña.**
+    * **Asociado a:** HU06, CA-06.1
+    * **Precondiciones:** El usuario ha iniciado sesión y ha comprado previamente el producto en cuestión.
+    * **Pasos:**
+        1.  El usuario navega a la página del producto que compró.
+        2.  Se desplaza a la sección de reseñas.
+    * **Resultado Esperado:** El formulario para escribir una nueva reseña es visible.
+
+* **CP06-002: Verificar que el no-comprador no puede ver el formulario.**
+    * **Asociado a:** HU06, CA-06.2
+    * **Precondiciones:** El usuario ha iniciado sesión y NO ha comprado el producto en cuestión.
+    * **Pasos:**
+        1.  El usuario navega a la página del producto que NO compró.
+        2.  Se desplaza a la sección de reseñas.
+    * **Resultado Esperado:** El formulario para escribir una nueva reseña NO es visible. Se puede mostrar un mensaje como "Solo los usuarios que compraron este producto pueden dejar una reseña".
+
+---
+
+### HU07 - Como usuario registrado, quiero calificar un producto con estrellas del 1 al 5.
+
+#### Paso 1: Expandir Criterios de Aceptación
+
+* **CA-07.1 (Éxito - Guardar Calificación):**
+    * **Dada** la situación de que un usuario registrado ha comprado un producto, **cuándo** deja una reseña y selecciona una calificación de 4 estrellas, **debe** guardarse la reseña con el valor "4" y la calificación promedio del producto debe actualizarse.
+* **CA-07.2 (Error - Calificación fuera de rango):**
+    * **Dada** la situación de que un usuario está en el formulario de reseña, **cuándo** intenta enviar el formulario con una calificación no válida (ej: 0 o 6), **debe** mostrarse un mensaje de error de validación y la reseña no debe guardarse.
+* **CA-07.3 (Error - Sin Calificación):**
+    * **Dada** la situación de que un usuario está en el formulario de reseña, **cuándo** intenta enviar el formulario sin seleccionar ninguna estrella, **debe** mostrarse un mensaje indicando que la calificación es obligatoria.
+
+#### Paso 2: Diseñar los Casos de Prueba (CP)
+
+* **CP07-001: Verificación de envío con calificación válida (4 estrellas).**
+    * **Asociado a:** HU07, CA-07.1
+    * **Precondiciones:** El usuario está logueado y ha comprado el producto.
+    * **Pasos:**
+        1.  Navegar a la página del producto.
+        2.  Abrir el formulario de reseña.
+        3.  Seleccionar 4 estrellas en el widget de calificación.
+        4.  Rellenar cualquier otro campo obligatorio (ej: texto de la reseña).
+        5.  Hacer clic en "Enviar".
+    * **Resultado Esperado:** La reseña se publica y muestra 4 estrellas. La calificación promedio del producto se recalcula correctamente.
+
+* **CP07-002: Verificación de envío sin calificación.**
+    * **Asociado a:** HU07, CA-07.3
+    * **Precondiciones:** El usuario está logueado y en el formulario de reseña.
+    * **Pasos:**
+        1.  Abrir el formulario de reseña.
+        2.  No seleccionar ninguna estrella.
+        3.  Rellenar el texto de la reseña.
+        4.  Hacer clic en "Enviar".
+    * **Resultado Esperado:** El formulario muestra un mensaje de error como "Este campo es obligatorio" cerca de las estrellas y la reseña no se guarda.
+
+---
+
+### HU08 - Como visitante, quiero ver la calificación promedio de un producto para decidir si lo compro.
+
+#### Paso 1: Expandir Criterios de Aceptación
+
+* **CA-08.1 (Cálculo de promedio):**
+    * **Dada** la situación de que un producto tiene dos reseñas (una de 5 y otra de 3 estrellas), **cuándo** un visitante ve la página del producto, **debe** mostrarse una calificación promedio de 4.0 estrellas.
+* **CA-08.2 (Actualización de promedio):**
+    * **Dada** la situación anterior, **cuándo** un tercer usuario añade una reseña de 4 estrellas, **debe** actualizarse la calificación promedio a 4.0 estrellas ((5+3+4)/3).
+
+#### Paso 2: Diseñar los Casos de Prueba (CP)
+
+* **CP08-001: Verificar cálculo y visualización del promedio inicial.**
+    * **Asociado a:** HU08, CA-08.1
+    * **Precondiciones:** Un producto tiene exactamente 2 reseñas en la base de datos: una con 5 estrellas y otra con 3.
+    * **Pasos:**
+        1.  Navegar a la página del producto como visitante (sin iniciar sesión).
+    * **Resultado Esperado:** La página muestra una calificación promedio de "4.0" (o su equivalente visual en estrellas).
+
+* **CP08-002: Verificar actualización del promedio al añadir nueva reseña.**
+    * **Asociado a:** HU08, CA-08.2
+    * **Precondiciones:** El producto tiene 2 reseñas (5 y 3 estrellas, promedio 4.0). Un usuario que compró el producto ha iniciado sesión.
+    * **Pasos:**
+        1.  El usuario añade una nueva reseña con una calificación de 4 estrellas.
+        2.  Una vez guardada, recargar la página del producto.
+    * **Resultado Esperado:** La calificación promedio mostrada se mantiene en "4.0".
+
+---
+
+### HU09 - Como visitante, quiero ver cuántas reseñas tiene un producto.
+
+#### Paso 1: Expandir Criterios de Aceptación
+
+* **CA-09.1 (Visualización de contador):**
+    * **Dada** la situación de que un producto tiene exactamente 15 reseñas, **cuándo** un visitante ve la página del producto, **debe** mostrarse el número "15" junto a la calificación de estrellas.
+* **CA-09.2 (Actualización de contador):**
+    * **Dada** la situación anterior, **cuándo** se añade una nueva reseña, el contador **debe** actualizarse a 16.
+
+#### Paso 2: Diseñar los Casos de Prueba (CP)
+
+* **CP09-001: Verificar que el contador de reseñas muestra el número correcto.**
+    * **Asociado a:** HU09, CA-09.1
+    * **Precondiciones:** Un producto tiene exactamente 15 reseñas en la base de datos.
+    * **Pasos:**
+        1.  Navegar a la página del producto como visitante.
+    * **Resultado Esperado:** Se muestra el texto "(15 reseñas)" o similar, junto a la calificación promedio.
+
+* **CP09-002: Verificar que el contador se actualiza al añadir una nueva reseña.**
+    * **Asociado a:** HU09, CA-09.2
+    * **Precondiciones:** El producto tiene 15 reseñas. Un usuario que compró el producto ha iniciado sesión.
+    * **Pasos:**
+        1.  El usuario añade y guarda una nueva reseña.
+        2.  Recargar la página del producto.
+    * **Resultado Esperado:** El contador de reseñas ahora muestra el número 16.
+
+---
+
+### HU10 - Como usuario, quiero ordenar las reseñas por fecha, calificación y utilidad para leer las más relevantes.
+
+#### Paso 1: Expandir Criterios de Aceptación
+
+* **CA-10.1 (Ordenar por Fecha):**
+    * **Dada** la situación de que un usuario está viendo las reseñas de un producto, **cuándo** selecciona la opción de ordenar por "Fecha más reciente", **debe** mostrarse la lista de reseñas ordenada desde la más nueva a la más antigua.
+* **CA-10.2 (Ordenar por Calificación):**
+    * **Dada** la situación de que un usuario está viendo las reseñas de un producto, **cuándo** selecciona la opción de ordenar por "Mejor calificación", **debe** mostrarse la lista de reseñas ordenada de 5 estrellas a 1 estrella.
+* **CA-10.3 (Ordenar por Utilidad):**
+    * **Dada** la situación de que un usuario está viendo las reseñas de un producto, **cuándo** selecciona la opción de ordenar por "Más útiles", **debe** mostrarse la lista de reseñas ordenada por la cantidad de votos "útil" que ha recibido cada una, de mayor a menor.
+
+#### Paso 2: Diseñar los Casos de Prueba (CP)
+
+* **CP10-001: Verificación de ordenamiento por Fecha.**
+    * **Asociado a:** HU10, CA-10.1
+    * **Precondiciones:** Un producto tiene 3 reseñas con fechas diferentes: A (ayer), B (la semana pasada), C (hoy).
+    * **Pasos:**
+        1.  Navegar a la página del producto.
+        2.  Hacer clic en el control de ordenamiento y seleccionar "Fecha más reciente".
+    * **Resultado Esperado:** Las reseñas aparecen en el siguiente orden: C, A, B.
+
+* **CP10-002: Verificación de ordenamiento por Calificación.**
+    * **Asociado a:** HU10, CA-10.2
+    * **Precondiciones:** Un producto tiene 3 reseñas con calificaciones diferentes: A (4 estrellas), B (5 estrellas), C (2 estrellas).
+    * **Pasos:**
+        1.  Navegar a la página del producto.
+        2.  Hacer clic en el control de ordenamiento y seleccionar "Mejor calificación".
+    * **Resultado Esperado:** Las reseñas aparecen en el siguiente orden: B, A, C.
+
+* **CP10-003: Verificación de ordenamiento por Utilidad.**
+    * **Asociado a:** HU10, CA-10.3
+    * **Precondiciones:** Un producto tiene 3 reseñas con votos de utilidad diferentes: A (5 votos), B (12 votos), C (2 votos).
+    * **Pasos:**
+        1.  Navegar a la página del producto.
+        2.  Hacer clic en el control de ordenamiento y seleccionar "Más útiles".
+    * **Resultado Esperado:** Las reseñas aparecen en el siguiente orden: B, A, C.
 
 # 4. Checklist Calidad del Software
 
