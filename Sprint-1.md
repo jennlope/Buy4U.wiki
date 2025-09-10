@@ -54,6 +54,50 @@
 | **Cumplimiento Funcional** | Sí, todas las historias de usuario definidas para el Sprint 1 fueron implementadas de manera exitosa en el MVP1, cumpliendo con los criterios de aceptación establecidos y sin presentar inconvenientes durante su desarrollo. |
 | **Gestión técnica del desarrollo**| Sí, se hizo un uso adecuado de las herramientas de desarrollo, en particular Git, sin inconvenientes. Todo el código correspondiente al MVP1 fue gestionado de manera correcta mediante control de versiones y se encuentra completamente consolidado en el repositorio de GitHub. |
 
+# 4. Checklist Calidad del Software
+
+## 1. Estándares de Nombramiento y Estilo
+
+El proyecto se adhiere de manera estricta al estándar de estilo **PEP 8**, la guía de estilo oficial para código Python.
+
+- **Referencia Oficial:** [PEP 8 -- Style Guide for Python Code](https://peps.python.org/pep-0008/)
+
+### Justificación
+
+La elección de **PEP 8** se basa en los siguientes motivos:
+
+* **Estándar Comunitario:** Es la convención más reconocida y utilizada en el ecosistema Python, lo que facilita la incorporación de nuevos desarrolladores.
+* **Legibilidad:** Un estilo consistente mejora drásticamente la legibilidad del código, haciendo más fácil entender, depurar y dar mantenimiento al software.
+* **Consistencia:** Asegura que todo el código del proyecto tenga una apariencia uniforme, independientemente de quién lo haya escrito.
+
+### Resumen de Reglas Principales
+
+A continuación, se resumen las convenciones de nombramiento más importantes seguidas en el proyecto:
+
+* **Nombres de Clases:** Se utiliza `PascalCase` (o `CapWords`).
+    * *Ejemplo:* `CreateReviewView`, `Product`, `ReviewForm`.
+* **Funciones, Métodos y Variables:** Se utiliza `snake_case` (minúsculas separadas por guiones bajos).
+    * *Ejemplo:* `def form_valid`, `get_success_url`, `review_list`.
+* **Constantes:** Se utiliza `SCREAMING_SNAKE_CASE` (mayúsculas separadas por guiones bajos).
+    * *Ejemplo:* `MAX_RETRIES`, `DEFAULT_TIMEOUT`.
+* **Módulos y Paquetes:** Se utiliza `snake_case` (nombres cortos en minúsculas).
+    * *Ejemplo:* `shop.models`, `reviews.utils`.
+## 2. Análisis Estático de Código
+
+Para garantizar el cumplimiento automático de los estándares de estilo y detectar posibles errores de forma temprana, el proyecto utiliza un conjunto de herramientas de análisis estático.
+
+### Herramientas Utilizadas
+
+1.  **Formateador de Código: `Black`**
+    * **Descripción:** Es un formateador de código "opinado" que reformatea automáticamente el código para que cumpla con un subconjunto estricto de `PEP 8`.
+    * **Justificación:** Se eligió `Black` para eliminar por completo los debates sobre el formato del código. Su enfoque no negociable ahorra tiempo en las revisiones de código (Code Reviews), ya que el estilo deja de ser un punto de discusión. Garantiza una consistencia absoluta.
+    * **Configuración:** La configuración se encuentra en el archivo `pyproject.toml`.
+
+2.  **Linter: `Flake8`**
+    * **Descripción:** Es una herramienta que comprueba que el código cumpla con las convenciones de `PEP 8` y, además, detecta posibles errores lógicos, variables no utilizadas y otros problemas comunes.
+    * **Justificación:** `Flake8` es una herramienta ligera, rápida y muy configurable. Actúa como una red de seguridad que atrapa errores que el formateador no corrige, asegurando no solo que el código se vea bien, sino que también sea lógicamente correcto y limpio.
+    * **Configuración:** La configuración se encuentra en el archivo `pyproject.toml`.
+
 # Extras
 ## Estrategia de branching: GitHub Flow
 
