@@ -370,3 +370,8 @@ Para garantizar el cumplimiento automático de los estándares de estilo y detec
 * **Trunk Based Development:** favorece commits frecuentes directamente a trunk con feature flags. Requiere disciplina alta y pipeline estricto; nuestro equipo se beneficia más de PRs con revisión y ramas cortas.
 
 * **GitHub Flow:** balance ideal de simplicidad + control para un ritmo de HU por PR, con main como única rama larga.
+
+# Evidencias
+![6b388e1d-1bd0-4131-83fc-3f05b6ed565f](https://github.com/user-attachments/assets/4eb92563-23c7-4eae-a0b1-d2fbb914f717)
+![4e1fb6df-ac93-442b-9fff-0ad72d8598ea](https://github.com/user-attachments/assets/18104201-402d-48c3-883a-8d3c8c39f253)
+
