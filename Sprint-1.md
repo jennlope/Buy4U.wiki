@@ -83,6 +83,11 @@
         1.  El usuario `X` hace clic en el botón "Comprar" del producto `Y`.
         2.  Consultar la tabla de eventos en la base de datos.
     * **Resultado Esperado:** Se encuentra un nuevo registro con `user_id=X`, `product_id=Y`, `event_type='click_compra'`, y un `timestamp` actual.
+<img width="926" height="871" alt="image" src="https://github.com/user-attachments/assets/c7d5329a-3506-4ae7-91db-f22822f348cf" />
+<img width="1157" height="302" alt="image" src="https://github.com/user-attachments/assets/54e98130-7a27-4d06-aa77-c09f7fd608ae" />
+<img width="1098" height="253" alt="image" src="https://github.com/user-attachments/assets/f39b4ccf-4178-480e-8da8-56d5c0593bae" />
+<img width="1166" height="364" alt="image" src="https://github.com/user-attachments/assets/5a41c03a-893d-4fd1-bf9c-f2dc0d991e8f" />
+
 
 ---
 
@@ -104,6 +109,10 @@
         3.  Finalmente, visita la página del producto C.
         4.  Consultar la tabla del historial de navegación para el usuario `X`.
     * **Resultado Esperado:** La consulta devuelve 3 registros distintos, uno por cada visita a los productos A, B y C, asociados al `user_id=X`.
+<img width="1098" height="805" alt="image" src="https://github.com/user-attachments/assets/d5e103d0-9325-448c-be18-d96165e394eb" />
+<img width="1049" height="790" alt="image" src="https://github.com/user-attachments/assets/ca103403-f76f-40bd-a872-75e0303f3c23" />
+<img width="1129" height="803" alt="image" src="https://github.com/user-attachments/assets/6922e7ce-401d-4923-9f76-f1b51fc39fcd" />
+<img width="921" height="333" alt="image" src="https://github.com/user-attachments/assets/5420959b-eeea-48ab-987b-ea880b48efea" />
 
 ---
 
@@ -133,6 +142,9 @@
         1.  El usuario navega a la sección "Mi Cuenta".
         2.  Hace clic en "Historial de Compras".
     * **Resultado Esperado:** La página muestra un mensaje claro, como "Aún no has realizado ninguna compra", en lugar de una tabla vacía.
+<img width="1130" height="848" alt="image" src="https://github.com/user-attachments/assets/1e025abd-cd48-4393-89e2-3f64c37ec1e6" />
+Usuario que no ha realizado compras
+<img width="937" height="413" alt="image" src="https://github.com/user-attachments/assets/66dcd727-3016-4c5e-9a99-7b2356c68eb1" />
 
 ---
 
@@ -162,6 +174,11 @@
         1.  El usuario navega a la página del producto que NO compró.
         2.  Se desplaza a la sección de reseñas.
     * **Resultado Esperado:** El formulario para escribir una nueva reseña NO es visible. Se puede mostrar un mensaje como "Solo los usuarios que compraron este producto pueden dejar una reseña".
+<img width="940" height="828" alt="image" src="https://github.com/user-attachments/assets/298de9cc-bb9b-4909-acdb-7b0d5fafd140" />
+<img width="937" height="807" alt="image" src="https://github.com/user-attachments/assets/726a5922-f4da-4e72-a739-528121c3f438" />
+<img width="948" height="262" alt="image" src="https://github.com/user-attachments/assets/221b876a-9f89-4d58-b3a1-d3307fab3758" />
+Usuario no comprador
+<img width="877" height="691" alt="image" src="https://github.com/user-attachments/assets/bc22c582-149c-44e8-b84c-8ca1db4626b4" />
 
 ---
 
@@ -199,6 +216,11 @@
         4.  Hacer clic en "Enviar".
     * **Resultado Esperado:** El formulario muestra un mensaje de error como "Este campo es obligatorio" cerca de las estrellas y la reseña no se guarda.
 
+<img width="937" height="807" alt="image" src="https://github.com/user-attachments/assets/726a5922-f4da-4e72-a739-528121c3f438" />
+<img width="877" height="691" alt="image" src="https://github.com/user-attachments/assets/bc22c582-149c-44e8-b84c-8ca1db4626b4" />
+<img width="948" height="262" alt="image" src="https://github.com/user-attachments/assets/221b876a-9f89-4d58-b3a1-d3307fab3758" />
+<img width="926" height="877" alt="image" src="https://github.com/user-attachments/assets/5ce244a8-ac99-493a-a904-c294232ba005" />
+
 ---
 
 ### HU08 - Como visitante, quiero ver la calificación promedio de un producto para decidir si lo compro.
@@ -226,6 +248,8 @@
         1.  El usuario añade una nueva reseña con una calificación de 4 estrellas.
         2.  Una vez guardada, recargar la página del producto.
     * **Resultado Esperado:** La calificación promedio mostrada se mantiene en "4.0".
+<img width="891" height="744" alt="image" src="https://github.com/user-attachments/assets/f1d21420-f8e2-4464-ac49-d57f849bbd41" />
+<img width="775" height="77" alt="image" src="https://github.com/user-attachments/assets/78783d71-fc17-4714-977f-06f300edfe34" />
 
 ---
 
@@ -254,6 +278,10 @@
         1.  El usuario añade y guarda una nueva reseña.
         2.  Recargar la página del producto.
     * **Resultado Esperado:** El contador de reseñas ahora muestra el número 16.
+
+Podemos ver la cantidad de reseñas, reseñas filtradas
+<img width="880" height="667" alt="image" src="https://github.com/user-attachments/assets/79770fc9-6d14-4060-9961-e84d59a37924" />
+<img width="569" height="292" alt="image" src="https://github.com/user-attachments/assets/626b775d-7f1b-4e9c-bbbd-6dd136db0426" />
 
 ---
 
@@ -293,6 +321,10 @@
         1.  Navegar a la página del producto.
         2.  Hacer clic en el control de ordenamiento y seleccionar "Más útiles".
     * **Resultado Esperado:** Las reseñas aparecen en el siguiente orden: B, A, C.
+
+<img width="880" height="667" alt="image" src="https://github.com/user-attachments/assets/79770fc9-6d14-4060-9961-e84d59a37924" />
+<img width="864" height="260" alt="image" src="https://github.com/user-attachments/assets/175ab19c-21f5-4935-b663-0a63b063358d" />
+<img width="867" height="269" alt="image" src="https://github.com/user-attachments/assets/46c07a4f-d3a9-46ad-a7fd-9fac59746667" />
 
 # 4. Checklist Calidad del Software
 
