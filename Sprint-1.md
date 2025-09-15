@@ -86,7 +86,7 @@
 
 ---
 
-### HU02 - Como sistema, quiero almacenar el historial de navegación de cada usuario para ofrecer análisis personalizados.
+### HU02 - Como administrador, quiero almacenar el historial de navegación de cada usuario para ofrecer análisis personalizados.
 
 #### Paso 1: Expandir Criterios de Aceptación
 
