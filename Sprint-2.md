@@ -96,7 +96,7 @@ El siguiente presupuesto detalla la inversión inicial de **$20,000,000 COP** pr
 | :--- | :--- |
 | Comisión de Pasarela de Pago | 2.99% + $900 por transacción |
 
----
+**Tipos de servicio a ofrecer y valor de venta por unidad o cliente**
 
 | Producto o Servicio | Valor por Unidad o Cliente |
 | :--- | :--- |
