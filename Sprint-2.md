@@ -194,7 +194,7 @@ Desde el mes 3 hasta el mes 8, se proyecta un crecimiento constante en la brecha
 Hacia el final del año, las ventas y los ingresos se estabilizan, manteniendo una rentabilidad operativa saludable. Este comportamiento sugiere que BUY4U logra consolidarse en el mercado local y generar un flujo financiero sostenible.
 
 
-# Protocolo de Pruebas de Usabilidad – BUY4U (Planificación)
+## Protocolo de Pruebas de Usabilidad – BUY4U (Planificación)
 
 ### 1. Objetivos de la Prueba
 El objetivo principal de estas pruebas de usabilidad es evaluar la facilidad de uso, la eficiencia y la satisfacción general del usuario con las funcionalidades clave del MVP2 de BUY4U. Buscamos identificar puntos de fricción, validar nuestras hipótesis de diseño y recoger feedback directo de nuestro público objetivo antes del lanzamiento.
