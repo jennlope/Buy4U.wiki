@@ -266,3 +266,30 @@ Para evaluar los resultados de forma objetiva, utilizaremos criterios medibles.
 **Métricas Cualitativas:**
 * **Comentarios y Feedback Directo:** Opiniones, sugerencias y frases literales de los usuarios durante la prueba.
 * **Observaciones del Moderador:** Puntos de duda, frustración o sorpresa observados durante la interacción del usuario con la plataforma.
+
+#Pruebas Automáticas de Software
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Funcionalidad (HU) | Tipo de Prueba | Justificación
+-- | -- | --
+HU01: Registrar automáticamente interacciones de usuarios con productos | Integración + Unitarias | Requiere validar que los eventos se capturen y guarden correctamente en la base de datos.
+HU02: Almacenar historial de navegación de usuarios | Integración | Depende del modelo de usuario y middleware de tracking, se prueba la correcta asociación de datos.
+HU03: Ver historial de compras del usuario | E2E + Integración | Es un flujo completo que depende del login y la base de datos de pedidos.
+HU04: Registrar historial de búsqueda de usuarios | Unitarias + Integración | Se valida que la búsqueda se almacene correctamente y que el modelo funcione en consultas.
+HU05: Filtrar analítica por fecha, categoría o demografía | Unitarias + Escenarios (Data Tests) | Requiere verificar filtros y parámetros sobre datasets simulados.
+HU06: Dejar una reseña escrita sobre un producto | E2E + Integración | Flujo completo desde el formulario del cliente hasta la base de datos.
+HU07: Calificar un producto (1–5 estrellas) | Unitarias + Integración | Verifica el modelo de calificación y la vista que recibe el POST.
+HU08: Ver calificación promedio de un producto | Unitarias | Solo involucra cálculo promedio desde reseñas existentes.
+HU09: Ver cuántas reseñas tiene un producto | Unitarias + Golden | Se valida que el conteo mostrado coincida con el real (se compara con salida esperada).
+HU10: Ordenar reseñas por fecha, calificación o utilidad | Integración + Propiedades | Se prueban los algoritmos de ordenamiento para distintos criterios.
+HU11: Generar gráficos con datos de ventas y comportamiento | Integración + Golden | Los gráficos JSON deben coincidir con el formato esperado (snapshot testing).
+HU12: Tendencias de visitas, compras y calificaciones (endpoint JSON) | Integración + Performance | Mide tiempos de respuesta de endpoints analíticos y la exactitud de datos agregados.
+HU13: Mostrar productos más vistos y comprados | Unitarias + Escenarios | Se valida la lógica del ranking y su correcto cálculo con datos de prueba.
+HU14: Exportar informes detallados (CSV) | Golden | Se compara el archivo generado con una versión esperada (contenido y formato).
+HU15: Generar informes detallados para administrador | Integración | Requiere verificar que se integren múltiples fuentes (ventas, reseñas, visitas).
+HU16: Ver estadísticas de calificaciones (promedio, desviación estándar, conteo) | Unitarias | Se prueban funciones matemáticas y agregaciones del modelo de reseñas.
+
+</body></html><!--EndFragment-->
+</body>
+</html>
