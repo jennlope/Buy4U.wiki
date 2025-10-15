@@ -192,3 +192,77 @@ Desde el mes 3 hasta el mes 8, se proyecta un crecimiento constante en la brecha
 
 **Estabilización:**  
 Hacia el final del año, las ventas y los ingresos se estabilizan, manteniendo una rentabilidad operativa saludable. Este comportamiento sugiere que BUY4U logra consolidarse en el mercado local y generar un flujo financiero sostenible.
+
+
+# Protocolo de Pruebas de Usabilidad – BUY4U (Planificación)
+
+### 1. Objetivos de la Prueba
+El objetivo principal de estas pruebas de usabilidad es evaluar la facilidad de uso, la eficiencia y la satisfacción general del usuario con las funcionalidades clave del MVP2 de BUY4U. Buscamos identificar puntos de fricción, validar nuestras hipótesis de diseño y recoger feedback directo de nuestro público objetivo antes del lanzamiento.
+
+---
+
+### 2. Perfil de los Participantes
+Se reclutarán entre 6 y 9 participantes que representen a nuestros tres *Buyer Personas* principales, definidos en el análisis de mercado:
+
+* **Estudiantes Universitarios (18-24 años):** Buscan un proceso rápido, buenos precios y confían en las opiniones de otros.
+* **Profesionales Conectados (25-35 años):** Valoran la seguridad, la eficiencia y la información detallada del producto.
+* **Emprendedores Digitales (30-45 años):** Utilizan la plataforma como una herramienta de negocio (vendedores) y valoran la claridad y las funciones avanzadas.
+
+---
+
+### 3. Metodología
+* **Formato:** Sesiones de usabilidad moderadas, uno a uno, de forma remota a través de una plataforma de videoconferencia (ej. Google Meet, Zoom).
+* **Duración:** Cada sesión tendrá una duración estimada de 30-45 minutos.
+* **Herramientas:**
+    * Prototipo funcional de la página web de BUY4U en un entorno de pruebas.
+    * Software para compartir pantalla y grabar la sesión (con consentimiento del usuario).
+    * Guion de la sesión para el moderador.
+    * Cuestionario post-sesión.
+
+---
+
+### 4. Escenarios y Tareas
+Se les presentarán a los usuarios escenarios realistas para que completen una serie de tareas. Las tareas están diseñadas para ser comprensibles y representar objetivos reales de los usuarios en la plataforma.
+
+**Escenario 1: Evaluación de un posible celular para comprar.**
+* **Contexto:** "Imagina que tu celular actual se dañó y necesitas encontrar un reemplazo rápidamente. Has escuchado de BUY4U y decides buscar un 'iPhone 13 usado'."
+* **Tarea 1.1:** Navega por el sitio hasta encontrar la página de detalles de un iPhone 13 usado.
+* **Tarea 1.2:** Para tomar una decisión informada, quieres saber qué opinan otros compradores. Encuentra la sección de reseñas y ordénalas para ver primero las que tienen la "Mejor calificación".
+* **Tarea 1.3:** Revisa la calificación promedio y el número total de reseñas que tiene el producto.
+
+**Escenario 2: Compartir tu experiencia sobre una compra anterior.**
+* **Contexto:** "Hace dos semanas compraste un 'Samsung Galaxy S22' a través de BUY4U y ahora quieres dejar tu opinión para ayudar a otros."
+* **Tarea 2.1:** Encuentra tu historial de compras para localizar la transacción del Samsung Galaxy S22.
+* **Tarea 2.2:** Accede a la página del producto desde tu historial y deja una reseña escrita con una calificación de 4 estrellas.
+
+**Escenario 3: Intentar dejar una reseña sin haber comprado.**
+* **Contexto:** "Un amigo te comentó sobre el 'Xiaomi Redmi Note 11' y quieres dejar un comentario en la página del producto."
+* **Tarea 3.1:** Busca el producto mencionado e intenta escribir una reseña.
+
+---
+
+### 5. Hipótesis y Preguntas de Investigación
+Las siguientes hipótesis se basan en supuestos de nuestro diseño y las preguntas de investigación están alineadas con las tareas definidas.
+
+* **Hipótesis 1:** Creemos que los usuarios encontrarán el proceso de búsqueda y filtrado de reseñas intuitivo, lo que les permitirá evaluar un producto de manera eficiente.
+* **Hipótesis 2:** Creemos que los usuarios que han comprado un producto podrán dejar una reseña sin dificultad, y que la restricción para no-compradores será clara y no causará frustración.
+
+**Preguntas de Investigación:**
+* ¿Pueden los usuarios encontrar un producto específico y su información clave (calificación, número de reseñas) sin ayuda?
+* ¿Descubren y utilizan las opciones para ordenar las reseñas? ¿Les aporta valor?
+* ¿El flujo para acceder al historial de compras y dejar una reseña desde allí es lógico para el usuario?
+* ¿Qué reacción tienen los usuarios cuando el sistema no les permite dejar una reseña de un producto que no han comprado? ¿Entienden el motivo?
+
+---
+
+### 6. Criterios de Evaluación y Métricas
+Para evaluar los resultados de forma objetiva, utilizaremos criterios medibles.
+
+**Métricas Cuantitativas:**
+* **Tasa de Éxito de la Tarea:** Porcentaje de usuarios que completan cada tarea con éxito. (Meta: > 90%).
+* **Tiempo en la Tarea:** Tiempo promedio que tardan los usuarios en completar cada tarea.
+* **Escala de Usabilidad del Sistema (SUS):** Cuestionario estandarizado de 10 preguntas que se pasará al final de la sesión para medir la percepción general de la usabilidad. (Meta: Puntuación > 75/100).
+
+**Métricas Cualitativas:**
+* **Comentarios y Feedback Directo:** Opiniones, sugerencias y frases literales de los usuarios durante la prueba.
+* **Observaciones del Moderador:** Puntos de duda, frustración o sorpresa observados durante la interacción del usuario con la plataforma.
