@@ -170,3 +170,17 @@ BUY4U necesita facilitar aproximadamente **30 ventas al mes** para cubrir sus co
 ### Gráfica de Proyección Anual
 
 Una gráfica de ingresos vs. egresos acumulados a lo largo de los 12 meses mostraría cómo la inversión inicial de $20 millones se recupera. Los ingresos operativos del primer año ($14.2 millones) comenzarían a amortizar esa inversión, con la expectativa de alcanzar el **punto de equilibrio global durante el segundo año de operación.**
+<img width="1600" height="933" alt="Code_Generated_Image" src="https://github.com/user-attachments/assets/3926940a-0b24-4188-bec0-3f863b4688a1" />
+
+### Análisis de la Gráfica
+
+Como se puede observar, la gráfica ilustra los puntos clave de la proyección financiera:
+
+**Punto de Equilibrio Operativo:**  
+Durante los dos primeros meses, los egresos (línea roja) superan a los ingresos (línea verde), lo que representa la fase inicial de inversión en marketing y crecimiento. A partir del mes 3, las líneas se cruzan y los ingresos comienzan a superar consistentemente a los egresos, indicando que el negocio ha alcanzado su punto de equilibrio operativo mensual.
+
+**Crecimiento y Rentabilidad:**  
+Desde el mes 3 hasta el mes 8, se proyecta un crecimiento constante en la brecha entre ingresos y egresos, lo que refleja una mayor rentabilidad mensual y una consolidación progresiva del modelo de negocio.
+
+**Estabilización:**  
+Hacia el final del año, las ventas y los ingresos se estabilizan, manteniendo una rentabilidad operativa saludable. Este comportamiento sugiere que BUY4U logra consolidarse en el mercado local y generar un flujo financiero sostenible.
