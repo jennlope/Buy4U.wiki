@@ -98,6 +98,14 @@ El siguiente presupuesto detalla la inversión inicial de **$20,000,000 COP** pr
 
 ---
 
+| Producto o Servicio | Valor por Unidad o Cliente |
+| :--- | :--- |
+| **Comisión por Venta (Marketplace Fee)** | 8% sobre el precio final de cada venta exitosa. |
+| **Publicidad Destacada para Vendedores** | Tarifa fija (ej. $15,000 COP) por destacar un producto en la parte superior de los resultados de búsqueda durante 7 días. |
+| **Suscripción Premium para Tiendas** | Cobro mensual (ej. $80,000 COP) por acceso a herramientas de analítica avanzada, comisiones reducidas y perfil de vendedor verificado. |
+
+---
+
 ### Primer Año de Operación
 
 **Modelo de Ingresos**  
