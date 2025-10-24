@@ -290,3 +290,5 @@ Cada historia de usuario (HU) está cubierta por al menos un tipo de prueba auto
 | **HU14:** Exportar informes detallados (CSV) | Golden | Se compara el archivo generado con una versión esperada (contenido y formato). |
 | **HU15:** Generar informes detallados para administrador | Integración | Requiere verificar que se integren múltiples fuentes (ventas, reseñas, visitas). |
 | **HU16:** Ver estadísticas de calificaciones (promedio, desviación estándar, conteo) | Unitarias | Se prueban funciones matemáticas y agregaciones del modelo de reseñas. |
+
+### Estas pruebas estan en la rama **PruebasJuan**
