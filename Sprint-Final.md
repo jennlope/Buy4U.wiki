@@ -73,10 +73,6 @@ La experiencia general fue **positiva**, ya que las pruebas manuales complementa
 
 ---
 
-## 🧾 Evidencia visual (opcional)
-
-
-
 # Pruebas Automáticas de Software
 
 ## Estrategia de Automatización
