@@ -173,15 +173,29 @@ Las pruebas se realizarán con entre **6 y 9 usuarios** que representen a los pr
 - **Tarea 2:** Revisa las reseñas y ordénalas por “Mejor calificación”.  
 - **Tarea 3:** Verifica la calificación promedio y el total de reseñas.
 
+![Imagen de WhatsApp 2025-11-05 a las 16 20 19_0e9671aa](https://github.com/user-attachments/assets/0267eb86-5c53-475d-99e2-7ce02bdfb621)
+
+
 ### Escenario 2 – Dejar una reseña después de una compra
-**Contexto:** “Compraste un *Samsung Galaxy S22* hace dos semanas y deseas dejar tu opinión.”  
+**Contexto:** “Compraste unos *Auriculares Inalámbricos* hace dos semanas y deseas dejar tu opinión.”  
 - **Tarea 1:** Accede a tu historial de compras.  
-- **Tarea 2:** Ingresa al producto y publica una reseña con 4 estrellas.
+- **Tarea 2:** Ingresa al producto y publica una reseña con 3 estrellas.
+
+![Imagen de WhatsApp 2025-11-05 a las 16 21 46_59876dbd](https://github.com/user-attachments/assets/6fd7fe0b-8d06-408f-aa8d-c66992649c7f)
+
+
+![Imagen de WhatsApp 2025-11-05 a las 16 21 14_8c7e9287](https://github.com/user-attachments/assets/78f3497c-e111-4761-aead-3f343c2e7e6d)
+
+
+
 
 ### Escenario 3 – Intentar reseñar sin haber comprado
 **Contexto:** “Visitas la página del *Xiaomi Redmi Note 11* y quieres dejar un comentario sin haberlo comprado.”  
 - **Tarea 1:** Intenta publicar una reseña.  
 - **Tarea 2:** Describe tu experiencia ante la restricción mostrada.
+
+![Imagen de WhatsApp 2025-11-05 a las 16 22 31_90d26074](https://github.com/user-attachments/assets/501bc136-3ac3-4fcd-b50f-7ab797fd2e58)
+
 
 ---
 
