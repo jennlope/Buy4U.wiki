@@ -10,7 +10,7 @@ Durante el desarrollo del proyecto Buy4U, se implementó una estrategia de prueb
 
 Las pruebas fueron desarrolladas utilizando el módulo de testing integrado en Django (django.test.TestCase), el cual permite simular peticiones HTTP, crear datos temporales en una base de datos de prueba y verificar comportamientos de vistas, modelos y formularios sin afectar la base de datos real.
 
-* python manage.py test accounts
+* pytest accounts/ -v -s
 * python manage.py test shop
 
 ## Cobertura de las Pruebas
@@ -25,6 +25,9 @@ Las pruebas verificaron:
 * Mensajes de éxito o error al autenticarse.
 
 * Redirecciones correctas después de cada acción.
+
+<img width="1001" height="392" alt="image" src="https://github.com/user-attachments/assets/34cea33f-5238-435f-9835-7cbf17f3cfc2" />
+
 
 ### App shop
 
@@ -43,6 +46,9 @@ Las pruebas incluyeron:
 * Validación de servicios externos (IA y clima) usando datos dummy.
 
 Durante las pruebas, se generaron objetos de ejemplo (Product, User, Category, etc.) en una base de datos temporal, lo que permitió comprobar el correcto funcionamiento del flujo sin depender de datos reales.
+
+<img width="1142" height="774" alt="image" src="https://github.com/user-attachments/assets/65ac43c7-fd11-432b-9371-8e98af683722" />
+
 
 ## Opinión y Experiencia
 
