@@ -151,19 +151,17 @@ El propósito es identificar posibles puntos de fricción, validar las decisione
 ## 2. Perfil de los Participantes
 Las pruebas se realizarán con entre **6 y 9 usuarios** que representen a los principales perfiles del público objetivo:
 
-- 🧑‍🎓 **Estudiantes (18–24 años):** buscan rapidez, precios accesibles y confianza en las reseñas.  
+- 🧑‍🎓 **Estudiantes (18–24 años):** buscan rapidez, precios accesibles, confianza en las reseñas y que la aplicación tenga cierta calidad y siga ciertos estandares.
 - 💼 **Adultos (50–70 años):** valoran seguridad, eficiencia y la simplicidad para usar la aplicación. 
 - 🚀 **Emprendedores (30–45 años):** usan la plataforma como canal de venta y aprecian la gestión simplificada.
 
 ---
 
 ## 3. Metodología
-- **Formato:** Sesiones moderadas uno a uno (Google Meet o Zoom).  
-- **Duración:** 10–20 minutos por sesión.  
+- **Formato:** Sesiones moderadas uno a uno (Google Meet o presenciales).  
+- **Duración:** 5–10 minutos por sesión.  
 - **Herramientas:**  
   - Prototipo funcional en entorno de pruebas Django.  
-  - Grabación de pantalla y voz (con consentimiento).  
-  - Guion de moderador y cuestionario post-sesión.
 
 ---
 
