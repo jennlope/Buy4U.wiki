@@ -225,8 +225,8 @@ Las pruebas se realizarán con entre **6 y 9 usuarios** que representen a los pr
 
 ## 7. Resultados Obtenidos
 - Los usuarios comprenden de forma intuitiva la navegación, los filtros y el flujo de reseñas.  
-- Las restricciones para dejar opiniones sin compra son entendidas como una **medida de confianza y seguridad** pero despues de que se les explicó porque no podian dejar la reseña
-- Se obtiene retroalimentación útil para ajustar la interfaz antes del despliegue final.
+- Las restricciones para dejar opiniones sin compra son entendidas como una **medida de confianza y seguridad**.
+- Se obtiene retroalimentación útil para ajustar la interfaz antes del despliegue final sobre el uso de los idiomas en la pagina.
 
 ---
 
