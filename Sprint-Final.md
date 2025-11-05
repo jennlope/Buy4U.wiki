@@ -1,3 +1,5 @@
+# Pruebas Funcionales Manuales
+
 # Pruebas Automáticas de Software
 
 ## Estrategia de Automatización
