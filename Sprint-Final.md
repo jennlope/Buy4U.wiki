@@ -143,3 +143,86 @@ Entre los principales beneficios observados:
 Posibilidad de automatizar la validación de funcionalidades críticas como el login, carrito y gestión de productos.
 
 A futuro, se planea extender la cobertura con herramientas como pytest, coverage y pytest-html para generar reportes visuales y medir el porcentaje de código probado.
+
+# Pruebas de Usabilidad — Proyecto BUY4U
+
+## 1. Objetivo
+Evaluar la **facilidad de uso, eficiencia y satisfacción** del usuario con las principales funcionalidades del MVP de **BUY4U**, un e-commerce enfocado en la compra y venta de celulares en Medellín.  
+El propósito es identificar posibles puntos de fricción, validar las decisiones de diseño y recopilar feedback directo antes del lanzamiento público.
+
+---
+
+## 2. Perfil de los Participantes
+Las pruebas se realizarán con entre **6 y 9 usuarios** que representen a los principales perfiles del público objetivo:
+
+- 🧑‍🎓 **Estudiantes (18–24 años):** buscan rapidez, precios accesibles y confianza en las reseñas.  
+- 💼 **Adultos (50–70 años):** valoran seguridad, eficiencia y la simplicidad para usar la aplicación. 
+- 🚀 **Emprendedores (30–45 años):** usan la plataforma como canal de venta y aprecian la gestión simplificada.
+
+---
+
+## 3. Metodología
+- **Formato:** Sesiones moderadas uno a uno (Google Meet o Zoom).  
+- **Duración:** 10–20 minutos por sesión.  
+- **Herramientas:**  
+  - Prototipo funcional en entorno de pruebas Django.  
+  - Grabación de pantalla y voz (con consentimiento).  
+  - Guion de moderador y cuestionario post-sesión.
+
+---
+
+## 4. Escenarios y Tareas
+
+###  Escenario 1 – Buscar y evaluar un producto
+**Contexto:** “Necesitas reemplazar tu celular actual y decides buscar un *iPhone 13 usado*.”  
+- **Tarea 1:** Encuentra el producto desde la página principal.  
+- **Tarea 2:** Revisa las reseñas y ordénalas por “Mejor calificación”.  
+- **Tarea 3:** Verifica la calificación promedio y el total de reseñas.
+
+### Escenario 2 – Dejar una reseña después de una compra
+**Contexto:** “Compraste un *Samsung Galaxy S22* hace dos semanas y deseas dejar tu opinión.”  
+- **Tarea 1:** Accede a tu historial de compras.  
+- **Tarea 2:** Ingresa al producto y publica una reseña con 4 estrellas.
+
+### Escenario 3 – Intentar reseñar sin haber comprado
+**Contexto:** “Visitas la página del *Xiaomi Redmi Note 11* y quieres dejar un comentario sin haberlo comprado.”  
+- **Tarea 1:** Intenta publicar una reseña.  
+- **Tarea 2:** Describe tu experiencia ante la restricción mostrada.
+
+---
+
+## 5. Hipótesis y Preguntas de Evaluación
+**Hipótesis:**
+1. Los usuarios podrán **buscar y filtrar productos fácilmente**.  
+2. El flujo de **reseñas y compras previas será claro** y evitará confusión.  
+
+**Preguntas Clave:**
+- ¿Los usuarios localizan la información clave (precio, calificación, reseñas) sin ayuda?  
+- ¿Entienden las restricciones para dejar reseñas?  
+- ¿El flujo “historial → producto → reseña” resulta lógico?
+
+---
+
+## 6. Métricas de Evaluación
+
+| Tipo | Métrica | Descripción | Meta |
+|------|----------|-------------|------|
+| **Cuantitativa** | Tasa de éxito | % de usuarios que completan la tarea correctamente | > 90% |
+| | Tiempo promedio | Duración media de cada tarea | < 2 min por tarea |
+| | Puntuación SUS | Evaluación general de usabilidad (System Usability Scale) | > 75/100 |
+| **Cualitativa** | Feedback directo | Comentarios verbales durante la sesión | — |
+| | Observaciones del moderador | Puntos de duda o confusión detectados | — |
+
+---
+
+## 7. Resultados Obtenidos
+- Los usuarios comprenden de forma intuitiva la navegación, los filtros y el flujo de reseñas.  
+- Las restricciones para dejar opiniones sin compra son entendidas como una **medida de confianza y seguridad** pero despues de que se les explicó porque no podian dejar la reseña
+- Se obtiene retroalimentación útil para ajustar la interfaz antes del despliegue final.
+
+---
+
+## 8. Conclusiones
+Las pruebas de usabilidad permitieron **mejorar la experiencia general**, validando que la interfaz sea **intuitiva, confiable y alineada con los valores del negocio**: confianza, innovación y eficiencia.  
+El proceso servió como insumo directo para priorizar ajustes en la UI y preparar la fase de pruebas de usuario en entorno productivo.
+
