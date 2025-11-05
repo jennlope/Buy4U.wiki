@@ -4,43 +4,43 @@
 
 Durante el desarrollo del proyecto Buy4U, se implementó una estrategia de pruebas automáticas enfocada en garantizar la correcta funcionalidad de las principales aplicaciones del sistema:
 
--accounts (autenticación de usuarios)
+* accounts (autenticación de usuarios)
 
--shop (gestión de productos, carrito de compras y vista de administrador)
+* shop (gestión de productos, carrito de compras y vista de administrador)
 
 Las pruebas fueron desarrolladas utilizando el módulo de testing integrado en Django (django.test.TestCase), el cual permite simular peticiones HTTP, crear datos temporales en una base de datos de prueba y verificar comportamientos de vistas, modelos y formularios sin afectar la base de datos real.
 
--python manage.py test accounts
--python manage.py test shop
+* python manage.py test accounts
+* python manage.py test shop
 
 ## Cobertura de las Pruebas
 ### App accounts
 
 Las pruebas verificaron:
 
--Registro de nuevos usuarios mediante UserCreationForm.
+* Registro de nuevos usuarios mediante UserCreationForm.
 
--Inicio y cierre de sesión con AuthenticationForm.
+* Inicio y cierre de sesión con AuthenticationForm.
 
--Mensajes de éxito o error al autenticarse.
+* Mensajes de éxito o error al autenticarse.
 
--Redirecciones correctas después de cada acción.
+* Redirecciones correctas después de cada acción.
 
 ### App shop
 
 Las pruebas incluyeron:
 
--Visualización de productos en la tienda (ShopView).
+* Visualización de productos en la tienda (ShopView).
 
--Filtrado por categoría y búsqueda de productos.
+* Filtrado por categoría y búsqueda de productos.
 
--Agregar, actualizar y eliminar productos del carrito (CartView).
+* Agregar, actualizar y eliminar productos del carrito (CartView).
 
--Creación y edición de productos en el panel de administración (admin_product_view).
+* Creación y edición de productos en el panel de administración (admin_product_view).
 
--Generación de reportes (GenerarReporteView).
+* Generación de reportes (GenerarReporteView).
 
--Validación de servicios externos (IA y clima) usando datos dummy.
+* Validación de servicios externos (IA y clima) usando datos dummy.
 
 Durante las pruebas, se generaron objetos de ejemplo (Product, User, Category, etc.) en una base de datos temporal, lo que permitió comprobar el correcto funcionamiento del flujo sin depender de datos reales.
 
@@ -51,9 +51,9 @@ El framework ofrece herramientas robustas y fáciles de integrar, lo que permite
 
 Entre los principales beneficios observados:
 
--Aumento de la confiabilidad del código y la seguridad en los cambios.
+* Aumento de la confiabilidad del código y la seguridad en los cambios.
 
--Reducción del tiempo invertido en pruebas manuales.
+* Reducción del tiempo invertido en pruebas manuales.
 
 Posibilidad de automatizar la validación de funcionalidades críticas como el login, carrito y gestión de productos.
 
